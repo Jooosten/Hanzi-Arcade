@@ -54,6 +54,18 @@ svg.s{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
 .seal{width:44px;height:44px;border-radius:10px;background:var(--seal);color:#fff;display:grid;place-items:center;font-family:var(--f-han);font-weight:900;font-size:26px;transform:rotate(-4deg);box-shadow:0 3px 0 color-mix(in srgb,var(--seal) 70%,#000);flex:none}
 .brand h1{font-size:24px;font-weight:800}
+.titles{display:flex;flex-wrap:wrap;gap:8px}
+.ttl{--c:var(--muted);flex:1 1 150px;min-width:0;max-width:260px;padding:7px 10px 8px;border-radius:12px;border:2px solid var(--c);background:var(--surface);background:color-mix(in srgb,var(--c) 13%,var(--surface));display:grid;gap:3px}
+.tt-top{display:flex;align-items:center;gap:6px;font-weight:800;font-size:14px;color:var(--ink);min-width:0}
+.tt-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tt-ic{color:var(--c);display:inline-flex;flex:none}.tt-ic .i{width:19px;height:19px;fill:currentColor;stroke:none}
+.tt-seal{width:16px;height:16px;border-radius:4px;background:var(--c);color:var(--surface);font:700 11px/16px var(--f-han);text-align:center}
+.tt-star{margin-left:auto;color:var(--c);font-size:12px;letter-spacing:1px;flex:none}
+.tt-sub{font-size:12px;color:var(--muted);font-weight:600}
+.tt-pips{display:flex;gap:3px;margin-top:2px}.tt-pips i{flex:1;height:6px;border-radius:3px;background:var(--line)}.tt-pips i.on{background:var(--c)}
+.ttl.p1,.ttl.p2,.ttl.p3{border-style:double;border-width:4px;padding:5px 8px 6px}
+.ttl.p2,.ttl.p3{box-shadow:0 0 10px color-mix(in srgb,var(--c) 55%,transparent)}
+.ttl.p3{outline:2px solid #D9A400;outline-offset:2px}
 .brand p{margin:0;font-size:13px;color:var(--muted)}
 .stats{display:flex;gap:6px}
 .stat{display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:var(--surface);border:2px solid var(--line);font-weight:700;font-variant-numeric:tabular-nums}
@@ -339,7 +351,7 @@ const store={
 const today=()=>new Date().toLocaleDateString('en-CA');
 const yesterday=()=>{const d=new Date();d.setDate(d.getDate()-1);return d.toLocaleDateString('en-CA')};
 let P=store.get('ha_p',{}), XP=store.get('ha_xp',0), DAY=store.get('ha_day',{d:'',xp:0}),
-    STREAK=store.get('ha_streak',{last:'',n:0}), BEST=store.get('ha_blitz',0),
+    STREAK=store.get('ha_streak',{last:'',n:0}), BEST=store.get('ha_blitz',0), BSTREAK=Math.max(store.get('ha_bstreak',0),(store.get('ha_streak',{n:0}).n)|0),
     SOUND=store.get('ha_snd',true), SCOPE=store.get('ha_scope','all'), LEARNED=store.get('ha_learned',0), FOCUS=store.get('ha_focus',0), PY=store.get('ha_py',false),
     GP=store.get('ha_g',{}), SKIPL=store.get('ha_skipl',false), THEME=store.get('ha_theme',null);
 document.body.classList.toggle('py-on',PY);
@@ -378,19 +390,19 @@ const sh=t=>{const h={apikey:SYNC_CFG.anonKey,'Content-Type':'application/json'}
 async function authCall(path,body){const r=await fetch(SYNC_CFG.url+'/auth/v1/'+path,{method:'POST',headers:sh(),body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error_description||j.msg||j.message||('Error '+r.status));return j}
 function keep(j,email){SS={email,uid:j.user.id,at:j.access_token,rt:j.refresh_token,exp:Date.now()+(j.expires_in||3600)*1000-60000};store.set('ha_sync',SS)}
 async function token(){if(!SS)throw new Error('signed out');if(Date.now()>SS.exp){const j=await authCall('token?grant_type=refresh_token',{refresh_token:SS.rt});keep(j,SS.email)}return SS.at}
-const snap=()=>({p:P,gp:GP,xp:XP,day:DAY,streak:STREAK,blitz:BEST,learned:LEARNED,focus:FOCUS});
+const snap=()=>({p:P,gp:GP,xp:XP,day:DAY,streak:STREAK,bs:BSTREAK,blitz:BEST,learned:LEARNED,focus:FOCUS});
 /* merge rules: never lose progress. per-word record with more practice wins; XP, best blitz, learned = max; newest streak wins */
 function mergeIn(r){
   if(!r||typeof r!=='object')return false;
-  const before=JSON.stringify([P,GP,XP,LEARNED,STREAK,BEST,DAY]);
+  const before=JSON.stringify([P,GP,XP,LEARNED,STREAK,BEST,DAY,BSTREAK]);
   for(const k in (r.p||{})){const a=P[k],b=r.p[k];if(b&&(!a||(b.c+b.w)>(a.c+a.w)))P[k]=b.f?{c:b.c|0,w:b.w|0,f:1}:{c:b.c|0,w:b.w|0}}
   for(const k in (r.gp||{})){const a=GP[k],b=r.gp[k];if(b&&(!a||(b.c+b.w)>(a.c+a.w)))GP[k]=b.f?{c:b.c|0,w:b.w|0,f:1}:{c:b.c|0,w:b.w|0}}
-  XP=Math.max(XP,r.xp|0);BEST=Math.max(BEST,r.blitz|0);
+  XP=Math.max(XP,r.xp|0);BEST=Math.max(BEST,r.blitz|0);BSTREAK=Math.max(BSTREAK,r.bs|0,(r.streak&&r.streak.n)|0);
   const rl=Math.min(WORDS.length,r.learned|0);if(rl>LEARNED){LEARNED=rl;if(r.focus!=null)FOCUS=r.focus}
   const rs=r.streak;if(rs&&rs.last&&(rs.last>STREAK.last||(rs.last===STREAK.last&&rs.n>STREAK.n)))STREAK={last:rs.last,n:rs.n};
   if(r.day&&r.day.d===DAY.d)DAY.xp=Math.max(DAY.xp,r.day.xp|0);
-  store.set('ha_p',P);store.set('ha_g',GP);store.set('ha_xp',XP);store.set('ha_blitz',BEST);store.set('ha_learned',LEARNED);store.set('ha_focus',FOCUS);store.set('ha_streak',STREAK);store.set('ha_day',DAY);
-  return JSON.stringify([P,GP,XP,LEARNED,STREAK,BEST,DAY])!==before;
+  store.set('ha_p',P);store.set('ha_g',GP);store.set('ha_xp',XP);store.set('ha_blitz',BEST);store.set('ha_learned',LEARNED);store.set('ha_focus',FOCUS);store.set('ha_streak',STREAK);store.set('ha_bstreak',BSTREAK);store.set('ha_day',DAY);
+  return JSON.stringify([P,GP,XP,LEARNED,STREAK,BEST,DAY,BSTREAK])!==before;
 }
 async function pushOnly(){const t=await token();const u=await fetch(SYNC_CFG.url+'/rest/v1/progress?on_conflict=user_id',{method:'POST',headers:{...sh(t),Prefer:'resolution=merge-duplicates'},body:JSON.stringify({user_id:SS.uid,data:snap(),updated_at:new Date().toISOString()})});if(!u.ok)throw new Error('write '+u.status)}
 const sstShow=()=>{const el=document.getElementById('sst');if(el)el.textContent=SYNC_ST};
@@ -600,7 +612,30 @@ function sample(n,ids){
 function touchStreak(){
   if(STREAK.last===today())return;
   STREAK={last:today(),n:STREAK.last===yesterday()?STREAK.n+1:1};
-  store.set('ha_streak',STREAK);
+  store.set('ha_streak',STREAK);if(STREAK.n>BSTREAK){BSTREAK=STREAK.n;store.set('ha_bstreak',BSTREAK)}
+}
+/* ---------- titles: best streak, level, words mastered ----------
+   A new title every 10 days / 50 levels / 50 words mastered, 10 pips per title (1 day or 5 levels or 5 words each). Titles 1-7 run through the rainbow;
+   after violet the colours start again at red with a prestige mark (stars, a double border, then a glow and a gold ring). */
+const TCOL=['#E5484D','#F08A24','#E9B800','#2FA84F','#1FA3C9','#3E63DD','#8E4EC6'];
+const TDEF=[
+ {k:'streak',step:10,per:1,ic:'flame',names:['Fresh Start','Spark','Ember','Flame','Blaze','Inferno','Phoenix','Dragonfire'],val:()=>BSTREAK,sub:v=>`Best streak · ${v} ${v===1?'day':'days'}`,unit:'days'},
+ {k:'level',step:50,per:5,ic:'bolt',names:['Beginner','Apprentice','Student','Scholar','Adept','Expert','Master','Sage'],val:()=>levelOf(XP),sub:v=>`Level ${v}`,unit:'levels'},
+ {k:'words',step:50,per:5,ic:'seal',names:['Seedling','Sprout','Bud','Blossom','Grove','Forest','Orchard','Evergreen'],val:()=>WORDS.slice(0,LEARNED).filter(w=>level(w.i)===3).length,sub:v=>`${v} ${v===1?'word':'words'} mastered`,unit:'words'}
+];
+function titleInfo(d){
+  const v=d.val(),t=Math.floor(v/d.step),into=v%d.step,pips=d.step/d.per,on=Math.floor(into/d.per);
+  const pre=t>0?Math.floor((t-1)/7):0,name=d.names[t?1+(t-1)%7:0],next=d.names[1+t%7];
+  return{v,t,on,pips,pre,name,next,col:t?TCOL[(t-1)%7]:'',left:d.step-into};
+}
+function titlesHtml(){
+  return `<div class="titles" aria-label="Your titles">${TDEF.map(d=>{
+    const x=titleInfo(d),stars=x.pre?(x.pre<=3?'★'.repeat(x.pre):'★×'+x.pre):'';
+    const ic=d.ic==='seal'?'<span class="tt-seal" aria-hidden="true">字</span>':I[d.ic];
+    return `<div class="ttl${x.pre?' p'+Math.min(3,x.pre):''}${x.t?'':' t0'}" ${x.col?`style="--c:${x.col}"`:''} title="Next title: ${esc(x.next)} in ${x.left} more ${d.unit}" role="group" aria-label="${esc(x.name+', '+d.sub(x.v)+(x.pre?', prestige '+x.pre:''))}">
+      <div class="tt-top"><span class="tt-ic">${ic}</span><span class="tt-name">${esc(x.name)}</span>${stars?`<span class="tt-star" aria-hidden="true">${stars}</span>`:''}</div>
+      <div class="tt-sub">${esc(d.sub(x.v))}</div>
+      <div class="tt-pips" aria-hidden="true">${Array.from({length:x.pips},(_,i)=>`<i${i<x.on?' class="on"':''}></i>`).join('')}</div></div>`}).join('')}</div>`;
 }
 const streakNow=()=>(STREAK.last===today()||STREAK.last===yesterday())?STREAK.n:0;
 function addXP(n){XP+=n;DAY.xp+=n;store.set('ha_xp',XP);store.set('ha_day',DAY)}
@@ -743,6 +778,7 @@ function viewHome(){
       <span class="stat xp" title="Total XP">${I.bolt}${XP}</span>
     </div>
   </header>
+  ${titlesHtml()}
   <section class="card goal" aria-label="Daily goal">
     <div class="goal-h"><span>Daily goal</span><span>${Math.min(DAY.xp,GOAL)} / ${GOAL} XP today</span></div>
     <div class="meter" role="progressbar" aria-valuenow="${Math.min(DAY.xp,GOAL)}" aria-valuemax="${GOAL}"><i style="width:${gp}%"></i></div>
@@ -1204,7 +1240,7 @@ document.addEventListener('click',e=>{
     else{quitArm=Date.now();toast('Tap again to quit. Progress in this lesson is lost.')}
   }
   else if(a==='reset'){
-    if(Date.now()-resetArm<3000){SEL=[];P={};GP={};store.set('ha_g',GP);XP=0;DAY={d:today(),xp:0};STREAK={last:'',n:0};BEST=0;LEARNED=0;FOCUS=0;SCOPE='all';store.set('ha_scope','all');store.set('ha_p',P);store.set('ha_xp',0);store.set('ha_day',DAY);store.set('ha_streak',STREAK);store.set('ha_blitz',0);store.set('ha_learned',0);store.set('ha_focus',0);dexI=null;viewHome();toast('Progress reset');if(SYNC_ON&&SS)pushOnly().catch(()=>{})}
+    if(Date.now()-resetArm<3000){SEL=[];P={};GP={};store.set('ha_g',GP);XP=0;DAY={d:today(),xp:0};STREAK={last:'',n:0};BSTREAK=0;store.set('ha_bstreak',0);BEST=0;LEARNED=0;FOCUS=0;SCOPE='all';store.set('ha_scope','all');store.set('ha_p',P);store.set('ha_xp',0);store.set('ha_day',DAY);store.set('ha_streak',STREAK);store.set('ha_blitz',0);store.set('ha_learned',0);store.set('ha_focus',0);dexI=null;viewHome();toast('Progress reset');if(SYNC_ON&&SS)pushOnly().catch(()=>{})}
     else{resetArm=Date.now();b.textContent='Tap again to erase all progress'}
   }
 });
