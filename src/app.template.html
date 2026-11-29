@@ -170,6 +170,7 @@ svg.s{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke
 .bgr{font-size:13px;color:var(--jade-t);font-weight:700;line-height:1.3}
 .csearch{width:100%;border:2px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface);color:var(--ink);font:inherit}
 .csearch::placeholder{color:var(--muted)}
+.csrow{display:flex;gap:8px;align-items:stretch}.csrow .csearch{flex:1 1 auto;min-width:0;width:auto}.cen{flex:none;justify-content:center}.cen[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .csr{text-align:left;margin:0}
 .cgroups{display:grid;gap:10px}
 .cb{display:grid;gap:8px}
@@ -466,7 +467,16 @@ const sat=(f,q)=>!!f&&f.b.some(i=>f.t.startsWith(q,i));
 /* with tone numbers: a tone number is optional anywhere, so zhong1guo2, zhongguo2 and zhong1guo all find 中国 */
 const isD=c=>c>='0'&&c<='9';
 const satN=(f,q)=>!!f&&f.b.some(i=>{let a=i,b=0;const T=f.t;while(b<q.length){if(a>=T.length)return false;const c=q[b],t=T[a];if(isD(t)&&!isD(c)){a++;continue}if(c!==t)return false;a++;b++}return true});
+let CEN=store.get('ha_cen',false);
+/* English mode: every typed word must start a word of the English meaning (so "wait" finds "to wait" but "ten" does not find "often") */
+function enSearcher(raw){
+  const ws=raw.toLowerCase().split(/[^a-z0-9']+/).filter(x=>x&&!['to','a','an','the','be'].includes(x));/* "to eat" finds eat */
+  if(!ws.length)return null;
+  const res=ws.map(x=>new RegExp('(^|[^a-z0-9])'+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));
+  return w=>{const e=w.en.toLowerCase();return res.every(r=>r.test(e))};
+}
 function searcher(raw){
+  if(CEN&&!/[\u4e00-\u9fff]/.test(raw))return enSearcher(raw);
   const q=cnorm(raw);if(!q)return null;
   const qv=q.replace(/ü/g,'v'),qu=q.replace(/ü/g,'u');
   if(/[\u4e00-\u9fff]/.test(q))return w=>w.h.includes(q);
@@ -556,7 +566,10 @@ function bump(o,k,ok){
 }
 function record(i,ok){bump(P,i,ok);store.set('ha_p',P)}
 function recordG(id,ok){bump(GP,id,ok);store.set('ha_g',GP)}
-const levelOf=xp=>Math.floor(xp/150)+1;
+/* each level needs 50 XP more than the one before: level 1 to 2 takes 150, 2 to 3 takes 200, 3 to 4 takes 250, ... Levels are worked out from total XP, so nothing is stored per level and every device agrees. */
+const lvNeed=l=>100+50*l,lvStart=l=>(l-1)*100+25*l*(l-1);
+const levelOf=xp=>{let l=1;while(lvStart(l+1)<=xp)l++;return l};
+const lvInfo=xp=>{const l=levelOf(xp);return{lv:l,into:xp-lvStart(l),need:lvNeed(l)}};
 const pool=()=>WORDS.slice(0,LEARNED).map(w=>w.i);
 /* practice scope: 'all' = every learned word, N = learned words of level N only */
 const scopeIds=sc=>pool().filter(i=>sc==='all'||WORDS[i].lv===sc);
@@ -684,6 +697,7 @@ let dexI=null, resetArm=0;
 let SEL=[];
 /* what is typed in the characters search box (kept across home re-renders) */
 let CQ='';
+const CPH_PY='Search by pinyin: hui, hui2, huí, zhong1guo2',CPH_EN='English meaning: wait, happy, eat';
 const selIds=()=>SEL.slice().sort((a,b)=>a-b).flatMap(b=>batchIds(b)).filter(i=>i<LEARNED);
 function updateSel(){
   document.querySelectorAll('.bsel').forEach(x=>x.setAttribute('aria-checked',String(SEL.includes(+x.dataset.b))));
@@ -692,7 +706,7 @@ function updateSel(){
 
 function viewHome(){
   L&&L.timer&&clearInterval(L.timer);L=null;scr('home');
-  const lv=levelOf(XP),lvPct=(XP%150)/150*100,gp=Math.min(100,DAY.xp/GOAL*100);
+  const LI=lvInfo(XP),lv=LI.lv,lvPct=LI.into/LI.need*100,gp=Math.min(100,DAY.xp/GOAL*100);
   const mastered=WORDS.slice(0,LEARNED).filter(w=>level(w.i)===3).length;
   const nb=nbOf(),latest=nb-1,hasNext=LEARNED<WORDS.length;
   SEL=SEL.filter(b=>b<nb);
@@ -724,7 +738,7 @@ function viewHome(){
   <section class="card goal" aria-label="Daily goal">
     <div class="goal-h"><span>Daily goal</span><span>${Math.min(DAY.xp,GOAL)} / ${GOAL} XP today</span></div>
     <div class="meter" role="progressbar" aria-valuenow="${Math.min(DAY.xp,GOAL)}" aria-valuemax="${GOAL}"><i style="width:${gp}%"></i></div>
-    <div class="goal-h"><span>Level ${lv}</span><span>${XP%150} / 150 XP to level ${lv+1}</span></div>
+    <div class="goal-h"><span>Level ${lv}</span><span>${LI.into} / ${LI.need} XP to level ${lv+1}</span></div>
     <div class="meter j"><i style="width:${lvPct}%"></i></div>
   </section>
   <section class="hero-cta">${cta}</section>
@@ -742,7 +756,7 @@ function viewHome(){
   </section>
   ${LEARNED&&GX.length?`<section class="sec"><button class="cta ghost" data-act="extras">HSK 4 grammar extras (${GX.length})</button><div class="meta">Optional: HSK 4 patterns to try early. They are not part of the level path.</div></section>`:''}
   ${LEARNED?`<section class="sec"><h2>Your characters <span style="font-size:14px;color:var(--muted);font-family:var(--f-body);font-weight:600">${mastered} of ${LEARNED} mastered</span></h2>
-    <input class="csearch" id="csearch" type="search" placeholder="Search by pinyin: hui, hui2, huí, zhong1guo2" aria-label="Search your characters by pinyin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+    <div class="csrow"><input class="csearch" id="csearch" type="search" placeholder="${CEN?CPH_EN:CPH_PY}" aria-label="Search your characters" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search"><button class="mini cen" id="cen" data-act="cen" aria-pressed="${CEN}" title="Search by English meaning instead of pinyin">English</button></div>
     <p class="meta csr" id="cres" hidden></p>
     <div class="card dex" id="dex"></div>
     <div id="cgroups" class="cgroups">${LEVELS.map((lw,li)=>{
@@ -778,7 +792,7 @@ function applySearch(){
   if(match&&!g.dataset.searching){g.dataset.searching='1';lvls.forEach(d=>{d.dataset.prev=d.open?'1':'0'})}
   lvls.forEach(d=>{d.hidden=!!match&&!d.querySelector('.tile:not([hidden])');if(match)d.open=true;else if(g.dataset.searching)d.open=d.dataset.prev==='1'});
   if(!match)delete g.dataset.searching;
-  if(res){res.hidden=!match;res.textContent=n?`${n} ${n===1?'character':'characters'} found`:`No characters match "${q}". Try the pinyin with or without tones, e.g. hui, hui2 or huí.`}
+  if(res){res.hidden=!match;res.textContent=n?`${n} ${n===1?'character':'characters'} found`:`No characters match "${q}". ${CEN?'Try part of the English meaning, e.g. wait or happy.':'Try the pinyin with or without tones, e.g. hui, hui2 or huí.'}`}
 }
 /* ---------- meeting new words ---------- */
 let IN=null;
@@ -1140,6 +1154,7 @@ document.addEventListener('click',e=>{
   else if(a==='syncnow')syncNow();
   else if(a==='syncout'){SS=null;store.set('ha_sync',null);SYNC_ST='';viewSync()}
   else if(a==='mixp')startLesson('mixed',{scope:scopeNow()});
+  else if(a==='cen'){CEN=!CEN;store.set('ha_cen',CEN);b.setAttribute('aria-pressed',String(CEN));const ci=document.getElementById('csearch');if(ci){ci.placeholder=CEN?CPH_EN:CPH_PY;ci.focus()}applySearch()}
   else if(a==='scope'){SCOPE=b.dataset.s==='all'?'all':+b.dataset.s;store.set('ha_scope',SCOPE);viewHome()}
   else if(a==='home')viewHome();
   else if(a==='opt')answer(+b.dataset.i);
