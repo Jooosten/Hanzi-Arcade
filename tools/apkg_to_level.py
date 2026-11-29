@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Convert a SuperChinese/HSK-style Anki .apkg into the app's level JSON.
-usage: apkg_to_level.py LevelN.apkg data/levelN.json   (needs ffmpeg for small audio)"""
+usage: apkg_to_level.py LevelN.apkg [LevelN_part2.apkg ...] data/levelN.json   (needs ffmpeg for small audio)
+Several .apkg files (for example a level split into parts) are merged into one level, ordered by each card's number.
+Handles both the old (collection.anki21 + JSON media map) and the new (collection.anki21b, zstd, protobuf media map) package formats; the new one needs `pip install zstandard`."""
 import sys, os, re, json, sqlite3, zipfile, tempfile, base64, subprocess, shutil, html
 from concurrent.futures import ThreadPoolExecutor
 
@@ -35,22 +37,65 @@ def tokens(sh, spy, spn):
         else: return None
     return out, [re.sub(r"[^\wüÜ]", '', t.lower()) for t in pw]
 
-def main(apkg, out):
-    tmp = tempfile.mkdtemp(); zipfile.ZipFile(apkg).extractall(tmp)
-    mp = json.load(open(os.path.join(tmp, 'media'), encoding='utf-8')); fn2id = {v: k for k, v in mp.items()}
-    db = sqlite3.connect(os.path.join(tmp, 'collection.anki21'))
-    rows = []
-    for (flds,) in db.execute('select flds from notes'):
-        f = flds.split('\x1f'); rows.append(f)
+def varint(b, i):
+    n = sh = 0
+    while True:
+        c = b[i]; i += 1; n |= (c & 0x7f) << sh; sh += 7
+        if c < 0x80: return n, i
+
+def media_names(blob):
+    """new-format media list: protobuf, repeated entry{1: filename}; the entry's position is the zip member name"""
+    names, i = [], 0
+    while i < len(blob):
+        tag, i = varint(blob, i); ln, i = varint(blob, i); ent = blob[i:i + ln]; i += ln
+        j, nm = 0, ''
+        while j < len(ent):
+            t, j = varint(ent, j)
+            if t & 7 == 2:
+                l, j = varint(ent, j)
+                if t >> 3 == 1: nm = ent[j:j + l].decode('utf-8')
+                j += l
+            else: _, j = varint(ent, j)
+        names.append(nm)
+    return names
+
+def load(apkg):
+    """-> (rows, file_for): rows are note field lists; file_for(name) returns the audio file's bytes or None"""
+    tmp = tempfile.mkdtemp(); z = zipfile.ZipFile(apkg); z.extractall(tmp)
+    if 'collection.anki21b' in z.namelist():
+        import zstandard, io
+        dz = zstandard.ZstdDecompressor()
+        un = lambda p: dz.stream_reader(io.BytesIO(open(p, 'rb').read())).read()
+        dbp = os.path.join(tmp, 'col.db'); open(dbp, 'wb').write(un(os.path.join(tmp, 'collection.anki21b')))
+        nm = media_names(un(os.path.join(tmp, 'media'))); idx = {n: str(k) for k, n in enumerate(nm)}
+        def file_for(name):
+            if name not in idx: return None
+            raw = open(os.path.join(tmp, idx[name]), 'rb').read()
+            return zstandard.ZstdDecompressor().stream_reader(io.BytesIO(raw)).read() if raw[:4] == b'(\xb5/\xfd' else raw
+    else:
+        dbp = os.path.join(tmp, 'collection.anki21')
+        mp = json.load(open(os.path.join(tmp, 'media'), encoding='utf-8')); idx = {v: k for k, v in mp.items()}
+        def file_for(name):
+            return open(os.path.join(tmp, idx[name]), 'rb').read() if name in idx else None
+    db = sqlite3.connect(dbp)
+    return [flds.split('\x1f') for (flds,) in db.execute('select flds from notes')], file_for, tmp
+
+def main(*args):
+    *apkgs, out = args
+    rows, loaders = [], []
+    for a in apkgs:
+        r, ff, tmp = load(a); rows += r; loaders.append((ff, tmp))
+    # a note's audio may come from any part: try each
+    file_for = lambda name: next((d for d in (ff(name) for ff, _ in loaders) if d), None)
     rows.sort(key=lambda f: int(f[0]) if f[0].strip().isdigit() else 10**9)
     ffmpeg = shutil.which('ffmpeg')
     def audio(name):
-        if not name or name not in fn2id: return ''
-        p = os.path.join(tmp, fn2id[name])
+        data = file_for(name) if name else None
+        if not data: return ''
         if ffmpeg:
-            r = subprocess.run([ffmpeg, '-v', 'error', '-i', p, '-ar', '24000', '-ac', '1', '-b:a', '24k', '-f', 'mp3', '-'], capture_output=True)
+            r = subprocess.run([ffmpeg, '-v', 'error', '-i', 'pipe:0', '-ar', '24000', '-ac', '1', '-b:a', '24k', '-f', 'mp3', '-'], input=data, capture_output=True)
             if r.returncode == 0 and r.stdout: return base64.b64encode(r.stdout).decode()
-        return base64.b64encode(open(p, 'rb').read()).decode()
+        return base64.b64encode(data).decode()
     words = []
     for f in rows:
         w = dict(h=clean(f[1]), py=clean(f[3]), pn=clean(f[4]).lower(), en=clean(f[5]), pos=clean(f[6]),
@@ -68,6 +113,6 @@ def main(apkg, out):
         res.append(d)
     json.dump(res, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'{out}: {len(res)} words, {os.path.getsize(out)/1e6:.1f} MB, order data for {sum("ch" in d for d in res)}, no-audio {sum(not d["a"] or not d["sa"] for d in res)}')
-    shutil.rmtree(tmp)
+    for _, t in loaders: shutil.rmtree(t, ignore_errors=True)
 
-if __name__ == '__main__': main(*sys.argv[1:3])
+if __name__ == '__main__': main(*sys.argv[1:])

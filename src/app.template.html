@@ -586,8 +586,8 @@ function addXP(n){XP+=n;DAY.xp+=n;store.set('ha_xp',XP);store.set('ha_day',DAY)}
 
 /* ---------- audio ---------- */
 const AU={};
-function aud(i,k){const key=k+i;if(!AU[key])AU[key]=new Audio('data:audio/mpeg;base64,'+WORDS[i][k==='w'?'a':'sa']);return AU[key]}
-function play(i,k){try{Object.values(AU).forEach(a=>a.pause());const a=aud(i,k);a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
+function aud(i,k){const key=k+i,d=WORDS[i][k==='w'?'a':'sa'];if(!d)return null;/* a few level 5-6 words have no sentence recording */if(!AU[key])AU[key]=new Audio('data:audio/mpeg;base64,'+d);return AU[key]}
+function play(i,k){try{Object.values(AU).forEach(a=>a.pause());const a=aud(i,k);if(!a)return;a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
 let ac;
 function tone(f,d,t0=0,type='sine',v=.08){
   if(!SOUND)return;

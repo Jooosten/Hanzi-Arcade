@@ -6202,8 +6202,7 @@
     "根据",
     "gēnjù"
    ]
-  ],
-  "ext": "HSK 4"
+  ]
  },
  {
   "id": "h4-jihu",
@@ -6294,200 +6293,7 @@
     "终于",
     "zhōngyú"
    ]
-  ],
-  "ext": "HSK 4"
- },
- {
-  "id": "h4-gengju",
-  "lv": 5,
-  "k": [
-   "根据"
-  ],
-  "t": "According to with 根据",
-  "p": "根据 + source，+ statement",
-  "n": "根据 introduces the source or evidence behind a statement: \"according to / based on\".",
-  "x": [
-   {
-    "h": "根据天气预报，明天会下雨。",
-    "py": "Gēnjù tiānqì yùbào, míngtiān huì xiàyǔ.",
-    "en": "According to the weather forecast, it will rain tomorrow.",
-    "ch": [
-     "根据",
-     "天气",
-     "预报，",
-     "明天",
-     "会",
-     "下雨。"
-    ],
-    "chp": [
-     "gēnjù",
-     "tiānqì",
-     "yùbào",
-     "míngtiān",
-     "huì",
-     "xiàyǔ"
-    ],
-    "g": "根据",
-    "gp": "gēnjù"
-   },
-   {
-    "h": "根据老师说的，明天考试。",
-    "py": "Gēnjù lǎoshī shuō de, míngtiān kǎoshì.",
-    "en": "According to the teacher, there is an exam tomorrow.",
-    "ch": [
-     "根据",
-     "老师",
-     "说",
-     "的，",
-     "明天",
-     "考试。"
-    ],
-    "chp": [
-     "gēnjù",
-     "lǎoshī",
-     "shuō",
-     "de",
-     "míngtiān",
-     "kǎoshì"
-    ],
-    "g": "根据",
-    "gp": "gēnjù"
-   },
-   {
-    "h": "根据地图，银行在左边。",
-    "py": "Gēnjù dìtú, yínháng zài zuǒbiān.",
-    "en": "According to the map, the bank is on the left.",
-    "ch": [
-     "根据",
-     "地图，",
-     "银行",
-     "在",
-     "左边。"
-    ],
-    "chp": [
-     "gēnjù",
-     "dìtú",
-     "yínháng",
-     "zài",
-     "zuǒbiān"
-    ],
-    "g": "根据",
-    "gp": "gēnjù"
-   }
-  ],
-  "d": [
-   [
-    "关于",
-    "guānyú"
-   ],
-   [
-    "除了",
-    "chúle"
-   ],
-   [
-    "为了",
-    "wèile"
-   ]
-  ],
-  "ext": "HSK 4"
- },
- {
-  "id": "h4-lian",
-  "lv": 5,
-  "k": [
-   "连"
-  ],
-  "t": "连...都 / 也...",
-  "p": "连 + noun + 都 / 也 + verb",
-  "n": "连...都... means \"even\". It stresses an extreme example to show that everything else is also true (or, with a negative, not true).",
-  "x": [
-   {
-    "h": "他连饭都没吃。",
-    "py": "Tā lián fàn dōu méi chī.",
-    "en": "He did not even eat.",
-    "ch": [
-     "他",
-     "连",
-     "饭",
-     "都",
-     "没",
-     "吃。"
-    ],
-    "chp": [
-     "tā",
-     "lián",
-     "fàn",
-     "dōu",
-     "méi",
-     "chī"
-    ],
-    "g": "连",
-    "gp": "lián"
-   },
-   {
-    "h": "我连他的名字都不知道。",
-    "py": "Wǒ lián tā de míngzi dōu bù zhīdao.",
-    "en": "I don't even know his name.",
-    "ch": [
-     "我",
-     "连",
-     "他",
-     "的",
-     "名字",
-     "都",
-     "不",
-     "知道。"
-    ],
-    "chp": [
-     "wǒ",
-     "lián",
-     "tā",
-     "de",
-     "míngzi",
-     "dōu",
-     "bù",
-     "zhīdao"
-    ],
-    "g": "连",
-    "gp": "lián"
-   },
-   {
-    "h": "连小孩子都知道。",
-    "py": "Lián xiǎo háizi dōu zhīdao.",
-    "en": "Even small children know.",
-    "ch": [
-     "连",
-     "小",
-     "孩子",
-     "都",
-     "知道。"
-    ],
-    "chp": [
-     "lián",
-     "xiǎo",
-     "háizi",
-     "dōu",
-     "zhīdao"
-    ],
-    "g": "连",
-    "gp": "lián"
-   }
-  ],
-  "d": [
-   [
-    "就",
-    "jiù"
-   ],
-   [
-    "才",
-    "cái"
-   ],
-   [
-    "也",
-    "yě"
-   ]
-  ],
-  "ext": "HSK 4"
+  ]
  },
  {
   "id": "h4-kenengbuyu",
@@ -6594,7 +6400,4999 @@
     "地",
     "de"
    ]
+  ]
+ },
+ {
+  "id": "h5-dang",
+  "lv": 5,
+  "k": [
+   "当"
   ],
-  "ext": "HSK 4"
+  "t": "When: 当...的时候",
+  "p": "当 + situation + 的时候，...",
+  "n": "当...的时候 means \"when ...\". 当 opens the time clause and 的时候 closes it. You can also use 的时候 on its own, without 当.",
+  "x": [
+   {
+    "h": "当我到家的时候，他已经睡了。",
+    "py": "Dāng wǒ dàojiā de shíhou, tā yǐjīng shuì le.",
+    "en": "When I got home, he was already asleep.",
+    "ch": [
+     "当",
+     "我",
+     "到家",
+     "的时候，",
+     "他",
+     "已经",
+     "睡",
+     "了。"
+    ],
+    "chp": [
+     "dāng",
+     "wǒ",
+     "dàojiā",
+     "de shíhou",
+     "tā",
+     "yǐjīng",
+     "shuì",
+     "le"
+    ],
+    "g": "当",
+    "gp": "dāng"
+   },
+   {
+    "h": "当你需要帮助的时候，可以找我。",
+    "py": "Dāng nǐ xūyào bāngzhù de shíhou, kěyǐ zhǎo wǒ.",
+    "en": "When you need help, you can come to me.",
+    "ch": [
+     "当",
+     "你",
+     "需要",
+     "帮助",
+     "的时候，",
+     "可以",
+     "找",
+     "我。"
+    ],
+    "chp": [
+     "dāng",
+     "nǐ",
+     "xūyào",
+     "bāngzhù",
+     "de shíhou",
+     "kěyǐ",
+     "zhǎo",
+     "wǒ"
+    ],
+    "g": "当",
+    "gp": "dāng"
+   },
+   {
+    "h": "当她听到这个消息的时候，非常开心。",
+    "py": "Dāng tā tīngdào zhège xiāoxi de shíhou, fēicháng kāixīn.",
+    "en": "When she heard the news, she was very happy.",
+    "ch": [
+     "当",
+     "她",
+     "听到",
+     "这个",
+     "消息",
+     "的时候，",
+     "非常",
+     "开心。"
+    ],
+    "chp": [
+     "dāng",
+     "tā",
+     "tīngdào",
+     "zhège",
+     "xiāoxi",
+     "de shíhou",
+     "fēicháng",
+     "kāixīn"
+    ],
+    "g": "当",
+    "gp": "dāng"
+   }
+  ],
+  "d": [
+   [
+    "以前",
+    "yǐqián"
+   ],
+   [
+    "以后",
+    "yǐhòu"
+   ],
+   [
+    "后来",
+    "hòulái"
+   ],
+   [
+    "当时",
+    "dāngshí"
+   ]
+  ]
+ },
+ {
+  "id": "h5-er",
+  "lv": 5,
+  "k": [
+   "而"
+  ],
+  "t": "Contrast and addition with 而",
+  "p": "A 而 B",
+  "n": "而 links two parts that contrast (\"whereas\") or that add to each other (\"and\"). It is more formal than 但是 and 和 and sits between the two parts.",
+  "x": [
+   {
+    "h": "他喜欢运动，而我喜欢看书。",
+    "py": "Tā xǐhuan yùndòng, ér wǒ xǐhuan kànshū.",
+    "en": "He likes sport, whereas I like reading.",
+    "ch": [
+     "他",
+     "喜欢",
+     "运动，",
+     "而",
+     "我",
+     "喜欢",
+     "看书。"
+    ],
+    "chp": [
+     "tā",
+     "xǐhuan",
+     "yùndòng",
+     "ér",
+     "wǒ",
+     "xǐhuan",
+     "kànshū"
+    ],
+    "g": "而",
+    "gp": "ér"
+   },
+   {
+    "h": "她年轻而美丽。",
+    "py": "Tā niánqīng ér měilì.",
+    "en": "She is young and beautiful.",
+    "ch": [
+     "她",
+     "年轻",
+     "而",
+     "美丽。"
+    ],
+    "chp": [
+     "tā",
+     "niánqīng",
+     "ér",
+     "měilì"
+    ],
+    "g": "而",
+    "gp": "ér"
+   },
+   {
+    "h": "这个办法简单而有用。",
+    "py": "Zhège bànfǎ jiǎndān ér yǒuyòng.",
+    "en": "This method is simple and useful.",
+    "ch": [
+     "这个",
+     "办法",
+     "简单",
+     "而",
+     "有用。"
+    ],
+    "chp": [
+     "zhège",
+     "bànfǎ",
+     "jiǎndān",
+     "ér",
+     "yǒuyòng"
+    ],
+    "g": "而",
+    "gp": "ér"
+   }
+  ],
+  "d": [
+   [
+    "但是",
+    "dànshì"
+   ],
+   [
+    "可是",
+    "kěshì"
+   ],
+   [
+    "而且",
+    "érqiě"
+   ],
+   [
+    "和",
+    "hé"
+   ]
+  ]
+ },
+ {
+  "id": "h5-que",
+  "lv": 5,
+  "k": [
+   "却",
+   "可是"
+  ],
+  "t": "But, yet: 可是 and 却",
+  "p": "A，可是 B  /  A，B 却 ...",
+  "n": "可是 starts the second clause, like 但是. 却 goes after the subject and before the verb and adds a feeling of surprise: \"yet, but actually\". They are often used together: 可是...却....",
+  "x": [
+   {
+    "h": "他很累，可是不想休息。",
+    "py": "Tā hěn lèi, kěshì bù xiǎng xiūxi.",
+    "en": "He is tired, but he does not want to rest.",
+    "ch": [
+     "他",
+     "很",
+     "累，",
+     "可是",
+     "不",
+     "想",
+     "休息。"
+    ],
+    "chp": [
+     "tā",
+     "hěn",
+     "lèi",
+     "kěshì",
+     "bù",
+     "xiǎng",
+     "xiūxi"
+    ],
+    "g": "可是",
+    "gp": "kěshì"
+   },
+   {
+    "h": "我等了很久，他却没来。",
+    "py": "Wǒ děng le hěn jiǔ, tā què méi lái.",
+    "en": "I waited a long time, but he did not come.",
+    "ch": [
+     "我",
+     "等",
+     "了",
+     "很久，",
+     "他",
+     "却",
+     "没",
+     "来。"
+    ],
+    "chp": [
+     "wǒ",
+     "děng",
+     "le",
+     "hěn jiǔ",
+     "tā",
+     "què",
+     "méi",
+     "lái"
+    ],
+    "g": "却",
+    "gp": "què"
+   },
+   {
+    "h": "这件衣服很漂亮，价格却很便宜。",
+    "py": "Zhè jiàn yīfu hěn piàoliang, jiàgé què hěn piányi.",
+    "en": "This dress is beautiful, yet the price is cheap.",
+    "ch": [
+     "这件",
+     "衣服",
+     "很",
+     "漂亮，",
+     "价格",
+     "却",
+     "很",
+     "便宜。"
+    ],
+    "chp": [
+     "zhè jiàn",
+     "yīfu",
+     "hěn",
+     "piàoliang",
+     "jiàgé",
+     "què",
+     "hěn",
+     "piányi"
+    ],
+    "g": "却",
+    "gp": "què"
+   }
+  ],
+  "d": [
+   [
+    "但是",
+    "dànshì"
+   ],
+   [
+    "而",
+    "ér"
+   ],
+   [
+    "不过",
+    "bùguò"
+   ],
+   [
+    "所以",
+    "suǒyǐ"
+   ]
+  ]
+ },
+ {
+  "id": "h5-zhiyao",
+  "lv": 5,
+  "k": [
+   "只要"
+  ],
+  "t": "As long as: 只要...就...",
+  "p": "只要 A，就 B",
+  "n": "只要 A，就 B means \"as long as A, then B\". A is enough to make B happen. Compare 只有...才..., where A is the only way.",
+  "x": [
+   {
+    "h": "只要你努力，就会成功。",
+    "py": "Zhǐyào nǐ nǔlì, jiù huì chénggōng.",
+    "en": "As long as you work hard, you will succeed.",
+    "ch": [
+     "只要",
+     "你",
+     "努力，",
+     "就",
+     "会",
+     "成功。"
+    ],
+    "chp": [
+     "zhǐyào",
+     "nǐ",
+     "nǔlì",
+     "jiù",
+     "huì",
+     "chénggōng"
+    ],
+    "g": "只要",
+    "gp": "zhǐyào"
+   },
+   {
+    "h": "只要有时间，我就去看你。",
+    "py": "Zhǐyào yǒu shíjiān, wǒ jiù qù kàn nǐ.",
+    "en": "As long as I have time, I will come and see you.",
+    "ch": [
+     "只要",
+     "有",
+     "时间，",
+     "我",
+     "就",
+     "去",
+     "看",
+     "你。"
+    ],
+    "chp": [
+     "zhǐyào",
+     "yǒu",
+     "shíjiān",
+     "wǒ",
+     "jiù",
+     "qù",
+     "kàn",
+     "nǐ"
+    ],
+    "g": "只要",
+    "gp": "zhǐyào"
+   },
+   {
+    "h": "只要天气好，我们就去爬山。",
+    "py": "Zhǐyào tiānqì hǎo, wǒmen jiù qù páshān.",
+    "en": "As long as the weather is good, we will go hiking.",
+    "ch": [
+     "只要",
+     "天气",
+     "好，",
+     "我们",
+     "就",
+     "去",
+     "爬山。"
+    ],
+    "chp": [
+     "zhǐyào",
+     "tiānqì",
+     "hǎo",
+     "wǒmen",
+     "jiù",
+     "qù",
+     "páshān"
+    ],
+    "g": "只要",
+    "gp": "zhǐyào"
+   }
+  ],
+  "d": [
+   [
+    "只有",
+    "zhǐyǒu"
+   ],
+   [
+    "如果",
+    "rúguǒ"
+   ],
+   [
+    "虽然",
+    "suīrán"
+   ],
+   [
+    "因为",
+    "yīnwèi"
+   ]
+  ]
+ },
+ {
+  "id": "h5-ting",
+  "lv": 5,
+  "k": [
+   "挺"
+  ],
+  "t": "Quite: 挺...的",
+  "p": "挺 + adjective / verb + 的",
+  "n": "挺 means \"rather, quite\" and is a little stronger than 比较. It is chatty, and 的 at the end of the sentence is common.",
+  "x": [
+   {
+    "h": "这家饭馆挺好吃的。",
+    "py": "Zhè jiā fànguǎn tǐng hǎochī de.",
+    "en": "This restaurant is quite good.",
+    "ch": [
+     "这家",
+     "饭馆",
+     "挺",
+     "好吃",
+     "的。"
+    ],
+    "chp": [
+     "zhè jiā",
+     "fànguǎn",
+     "tǐng",
+     "hǎochī",
+     "de"
+    ],
+    "g": "挺",
+    "gp": "tǐng"
+   },
+   {
+    "h": "他挺聪明的。",
+    "py": "Tā tǐng cōngmíng de.",
+    "en": "He is quite clever.",
+    "ch": [
+     "他",
+     "挺",
+     "聪明",
+     "的。"
+    ],
+    "chp": [
+     "tā",
+     "tǐng",
+     "cōngmíng",
+     "de"
+    ],
+    "g": "挺",
+    "gp": "tǐng"
+   },
+   {
+    "h": "我挺喜欢这个地方。",
+    "py": "Wǒ tǐng xǐhuan zhège dìfang.",
+    "en": "I quite like this place.",
+    "ch": [
+     "我",
+     "挺",
+     "喜欢",
+     "这个",
+     "地方。"
+    ],
+    "chp": [
+     "wǒ",
+     "tǐng",
+     "xǐhuan",
+     "zhège",
+     "dìfang"
+    ],
+    "g": "挺",
+    "gp": "tǐng"
+   }
+  ],
+  "d": [
+   [
+    "很",
+    "hěn"
+   ],
+   [
+    "太",
+    "tài"
+   ],
+   [
+    "比较",
+    "bǐjiào"
+   ],
+   [
+    "非常",
+    "fēicháng"
+   ]
+  ]
+ },
+ {
+  "id": "h5-bugan",
+  "lv": 5,
+  "k": [
+   "不管",
+   "无论"
+  ],
+  "t": "No matter what: 不管 / 无论...都...",
+  "p": "不管 / 无论 + question word or A 还是 B，都 + result",
+  "n": "不管 and 无论 mean \"no matter\". Put a question word or an either-or inside, and use 都 (or 也) before the result: the result is the same whatever the answer. 无论 is more formal.",
+  "x": [
+   {
+    "h": "不管天气怎么样，我们都去。",
+    "py": "Bùguǎn tiānqì zěnmeyàng, wǒmen dōu qù.",
+    "en": "No matter what the weather is like, we are going.",
+    "ch": [
+     "不管",
+     "天气",
+     "怎么样，",
+     "我们",
+     "都",
+     "去。"
+    ],
+    "chp": [
+     "bùguǎn",
+     "tiānqì",
+     "zěnmeyàng",
+     "wǒmen",
+     "dōu",
+     "qù"
+    ],
+    "g": "不管",
+    "gp": "bùguǎn"
+   },
+   {
+    "h": "无论你去哪儿，我都跟你去。",
+    "py": "Wúlùn nǐ qù nǎr, wǒ dōu gēn nǐ qù.",
+    "en": "No matter where you go, I will go with you.",
+    "ch": [
+     "无论",
+     "你",
+     "去",
+     "哪儿，",
+     "我",
+     "都",
+     "跟",
+     "你",
+     "去。"
+    ],
+    "chp": [
+     "wúlùn",
+     "nǐ",
+     "qù",
+     "nǎr",
+     "wǒ",
+     "dōu",
+     "gēn",
+     "nǐ",
+     "qù"
+    ],
+    "g": "无论",
+    "gp": "wúlùn"
+   },
+   {
+    "h": "不管贵不贵，他都要买。",
+    "py": "Bùguǎn guì bù guì, tā dōu yào mǎi.",
+    "en": "Expensive or not, he wants to buy it.",
+    "ch": [
+     "不管",
+     "贵",
+     "不",
+     "贵，",
+     "他",
+     "都",
+     "要",
+     "买。"
+    ],
+    "chp": [
+     "bùguǎn",
+     "guì",
+     "bù",
+     "guì",
+     "tā",
+     "dōu",
+     "yào",
+     "mǎi"
+    ],
+    "g": "不管",
+    "gp": "bùguǎn"
+   }
+  ],
+  "d": [
+   [
+    "即使",
+    "jíshǐ"
+   ],
+   [
+    "虽然",
+    "suīrán"
+   ],
+   [
+    "如果",
+    "rúguǒ"
+   ],
+   [
+    "只要",
+    "zhǐyào"
+   ]
+  ]
+ },
+ {
+  "id": "h5-shenzhi",
+  "lv": 5,
+  "k": [
+   "甚至"
+  ],
+  "t": "Even: 甚至",
+  "p": "A，甚至 B",
+  "n": "甚至 means \"even\" and adds a more extreme case to what you just said. It can go before a noun, a verb phrase or a whole clause, and is often followed by 都 or 也.",
+  "x": [
+   {
+    "h": "他工作很忙，甚至周末也不休息。",
+    "py": "Tā gōngzuò hěn máng, shènzhì zhōumò yě bù xiūxi.",
+    "en": "He is very busy at work, and does not even rest at the weekend.",
+    "ch": [
+     "他",
+     "工作",
+     "很",
+     "忙，",
+     "甚至",
+     "周末",
+     "也",
+     "不",
+     "休息。"
+    ],
+    "chp": [
+     "tā",
+     "gōngzuò",
+     "hěn",
+     "máng",
+     "shènzhì",
+     "zhōumò",
+     "yě",
+     "bù",
+     "xiūxi"
+    ],
+    "g": "甚至",
+    "gp": "shènzhì"
+   },
+   {
+    "h": "她太生气了，甚至哭了。",
+    "py": "Tā tài shēngqì le, shènzhì kū le.",
+    "en": "She was so angry that she even cried.",
+    "ch": [
+     "她",
+     "太",
+     "生气",
+     "了，",
+     "甚至",
+     "哭",
+     "了。"
+    ],
+    "chp": [
+     "tā",
+     "tài",
+     "shēngqì",
+     "le",
+     "shènzhì",
+     "kū",
+     "le"
+    ],
+    "g": "甚至",
+    "gp": "shènzhì"
+   },
+   {
+    "h": "很多人甚至不知道他的名字。",
+    "py": "Hěn duō rén shènzhì bù zhīdào tā de míngzi.",
+    "en": "Many people do not even know his name.",
+    "ch": [
+     "很多",
+     "人",
+     "甚至",
+     "不",
+     "知道",
+     "他",
+     "的",
+     "名字。"
+    ],
+    "chp": [
+     "hěn duō",
+     "rén",
+     "shènzhì",
+     "bù",
+     "zhīdào",
+     "tā",
+     "de",
+     "míngzi"
+    ],
+    "g": "甚至",
+    "gp": "shènzhì"
+   }
+  ],
+  "d": [
+   [
+    "连",
+    "lián"
+   ],
+   [
+    "更",
+    "gèng"
+   ],
+   [
+    "也",
+    "yě"
+   ],
+   [
+    "还",
+    "hái"
+   ]
+  ]
+ },
+ {
+  "id": "h5-tongguo",
+  "lv": 5,
+  "k": [
+   "通过"
+  ],
+  "t": "By means of: 通过",
+  "p": "通过 + method / experience，+ result",
+  "n": "通过 means \"through, by means of\". What follows it is how something is done or learned, and the main clause comes after. It is also a verb meaning \"to pass\".",
+  "x": [
+   {
+    "h": "通过朋友，我找到了这份工作。",
+    "py": "Tōngguò péngyou, wǒ zhǎodào le zhè fèn gōngzuò.",
+    "en": "I found this job through a friend.",
+    "ch": [
+     "通过",
+     "朋友，",
+     "我",
+     "找到",
+     "了",
+     "这份",
+     "工作。"
+    ],
+    "chp": [
+     "tōngguò",
+     "péngyou",
+     "wǒ",
+     "zhǎodào",
+     "le",
+     "zhè fèn",
+     "gōngzuò"
+    ],
+    "g": "通过",
+    "gp": "tōngguò"
+   },
+   {
+    "h": "他通过努力考上了大学。",
+    "py": "Tā tōngguò nǔlì kǎoshàng le dàxué.",
+    "en": "He got into university through hard work.",
+    "ch": [
+     "他",
+     "通过",
+     "努力",
+     "考上",
+     "了",
+     "大学。"
+    ],
+    "chp": [
+     "tā",
+     "tōngguò",
+     "nǔlì",
+     "kǎoshàng",
+     "le",
+     "dàxué"
+    ],
+    "g": "通过",
+    "gp": "tōngguò"
+   },
+   {
+    "h": "我们通过网络聊天。",
+    "py": "Wǒmen tōngguò wǎngluò liáotiān.",
+    "en": "We chat over the internet.",
+    "ch": [
+     "我们",
+     "通过",
+     "网络",
+     "聊天。"
+    ],
+    "chp": [
+     "wǒmen",
+     "tōngguò",
+     "wǎngluò",
+     "liáotiān"
+    ],
+    "g": "通过",
+    "gp": "tōngguò"
+   }
+  ],
+  "d": [
+   [
+    "经过",
+    "jīngguò"
+   ],
+   [
+    "因为",
+    "yīnwèi"
+   ],
+   [
+    "用",
+    "yòng"
+   ],
+   [
+    "根据",
+    "gēnjù"
+   ]
+  ]
+ },
+ {
+  "id": "h5-duiyu",
+  "lv": 5,
+  "k": [
+   "对于"
+  ],
+  "t": "As for: 对于",
+  "p": "对于 + topic / person，...",
+  "n": "对于 introduces the person or thing the sentence is about or aimed at: \"as for, regarding\". It often points to an attitude or an effect, while 关于 just names the subject.",
+  "x": [
+   {
+    "h": "对于这个问题，大家的看法不一样。",
+    "py": "Duìyú zhège wèntí, dàjiā de kànfǎ bù yíyàng.",
+    "en": "On this question, everyone sees it differently.",
+    "ch": [
+     "对于",
+     "这个",
+     "问题，",
+     "大家",
+     "的",
+     "看法",
+     "不",
+     "一样。"
+    ],
+    "chp": [
+     "duìyú",
+     "zhège",
+     "wèntí",
+     "dàjiā",
+     "de",
+     "kànfǎ",
+     "bù",
+     "yíyàng"
+    ],
+    "g": "对于",
+    "gp": "duìyú"
+   },
+   {
+    "h": "对于学生来说，这本书很有用。",
+    "py": "Duìyú xuésheng láishuō, zhè běn shū hěn yǒuyòng.",
+    "en": "For students, this book is very useful.",
+    "ch": [
+     "对于",
+     "学生",
+     "来说，",
+     "这本",
+     "书",
+     "很",
+     "有用。"
+    ],
+    "chp": [
+     "duìyú",
+     "xuésheng",
+     "láishuō",
+     "zhè běn",
+     "shū",
+     "hěn",
+     "yǒuyòng"
+    ],
+    "g": "对于",
+    "gp": "duìyú"
+   },
+   {
+    "h": "对于我来说，中文很难。",
+    "py": "Duìyú wǒ láishuō, zhōngwén hěn nán.",
+    "en": "For me, Chinese is hard.",
+    "ch": [
+     "对于",
+     "我",
+     "来说，",
+     "中文",
+     "很",
+     "难。"
+    ],
+    "chp": [
+     "duìyú",
+     "wǒ",
+     "láishuō",
+     "zhōngwén",
+     "hěn",
+     "nán"
+    ],
+    "g": "对于",
+    "gp": "duìyú"
+   }
+  ],
+  "d": [
+   [
+    "关于",
+    "guānyú"
+   ],
+   [
+    "根据",
+    "gēnjù"
+   ],
+   [
+    "对",
+    "duì"
+   ],
+   [
+    "为了",
+    "wèile"
+   ]
+  ]
+ },
+ {
+  "id": "h5-qizhong",
+  "lv": 5,
+  "k": [
+   "其中"
+  ],
+  "t": "Among them: 其中",
+  "p": "A...，其中 B...",
+  "n": "其中 means \"among them\" or \"of which\". It follows a group that was just mentioned and picks out part of it.",
+  "x": [
+   {
+    "h": "我有五个朋友，其中三个是老师。",
+    "py": "Wǒ yǒu wǔ ge péngyou, qízhōng sān ge shì lǎoshī.",
+    "en": "I have five friends, and three of them are teachers.",
+    "ch": [
+     "我",
+     "有",
+     "五个",
+     "朋友，",
+     "其中",
+     "三个",
+     "是",
+     "老师。"
+    ],
+    "chp": [
+     "wǒ",
+     "yǒu",
+     "wǔ ge",
+     "péngyou",
+     "qízhōng",
+     "sān ge",
+     "shì",
+     "lǎoshī"
+    ],
+    "g": "其中",
+    "gp": "qízhōng"
+   },
+   {
+    "h": "班里有二十个学生，其中十个是女生。",
+    "py": "Bānlǐ yǒu èrshí ge xuésheng, qízhōng shí ge shì nǚshēng.",
+    "en": "There are twenty students in the class, ten of them girls.",
+    "ch": [
+     "班里",
+     "有",
+     "二十个",
+     "学生，",
+     "其中",
+     "十个",
+     "是",
+     "女生。"
+    ],
+    "chp": [
+     "bānlǐ",
+     "yǒu",
+     "èrshí ge",
+     "xuésheng",
+     "qízhōng",
+     "shí ge",
+     "shì",
+     "nǚshēng"
+    ],
+    "g": "其中",
+    "gp": "qízhōng"
+   },
+   {
+    "h": "这里有很多公园，其中一个很有名。",
+    "py": "Zhèlǐ yǒu hěn duō gōngyuán, qízhōng yí ge hěn yǒumíng.",
+    "en": "There are many parks here, and one of them is very famous.",
+    "ch": [
+     "这里",
+     "有",
+     "很多",
+     "公园，",
+     "其中",
+     "一个",
+     "很",
+     "有名。"
+    ],
+    "chp": [
+     "zhèlǐ",
+     "yǒu",
+     "hěn duō",
+     "gōngyuán",
+     "qízhōng",
+     "yí ge",
+     "hěn",
+     "yǒumíng"
+    ],
+    "g": "其中",
+    "gp": "qízhōng"
+   }
+  ],
+  "d": [
+   [
+    "其他",
+    "qítā"
+   ],
+   [
+    "其实",
+    "qíshí"
+   ],
+   [
+    "一共",
+    "yígòng"
+   ],
+   [
+    "部分",
+    "bùfen"
+   ]
+  ]
+ },
+ {
+  "id": "h5-jishi",
+  "lv": 5,
+  "k": [
+   "即使"
+  ],
+  "t": "Even if: 即使...也...",
+  "p": "即使 A，也 B",
+  "n": "即使 A，也 B means \"even if A, B still\". A is a possibility that would normally change B, but does not.",
+  "x": [
+   {
+    "h": "即使下雨，我们也去。",
+    "py": "Jíshǐ xiàyǔ, wǒmen yě qù.",
+    "en": "Even if it rains, we will go.",
+    "ch": [
+     "即使",
+     "下雨，",
+     "我们",
+     "也",
+     "去。"
+    ],
+    "chp": [
+     "jíshǐ",
+     "xiàyǔ",
+     "wǒmen",
+     "yě",
+     "qù"
+    ],
+    "g": "即使",
+    "gp": "jíshǐ"
+   },
+   {
+    "h": "即使很累，他也坚持跑步。",
+    "py": "Jíshǐ hěn lèi, tā yě jiānchí pǎobù.",
+    "en": "Even when tired, he keeps on running.",
+    "ch": [
+     "即使",
+     "很",
+     "累，",
+     "他",
+     "也",
+     "坚持",
+     "跑步。"
+    ],
+    "chp": [
+     "jíshǐ",
+     "hěn",
+     "lèi",
+     "tā",
+     "yě",
+     "jiānchí",
+     "pǎobù"
+    ],
+    "g": "即使",
+    "gp": "jíshǐ"
+   },
+   {
+    "h": "即使你不说，我也明白。",
+    "py": "Jíshǐ nǐ bù shuō, wǒ yě míngbai.",
+    "en": "Even if you do not say it, I understand.",
+    "ch": [
+     "即使",
+     "你",
+     "不",
+     "说，",
+     "我",
+     "也",
+     "明白。"
+    ],
+    "chp": [
+     "jíshǐ",
+     "nǐ",
+     "bù",
+     "shuō",
+     "wǒ",
+     "yě",
+     "míngbai"
+    ],
+    "g": "即使",
+    "gp": "jíshǐ"
+   }
+  ],
+  "d": [
+   [
+    "如果",
+    "rúguǒ"
+   ],
+   [
+    "虽然",
+    "suīrán"
+   ],
+   [
+    "只要",
+    "zhǐyào"
+   ],
+   [
+    "不管",
+    "bùguǎn"
+   ]
+  ]
+ },
+ {
+  "id": "h5-biru",
+  "lv": 5,
+  "k": [
+   "比如"
+  ],
+  "t": "For example: 比如",
+  "p": "A，比如 B",
+  "n": "比如 introduces an example. It comes before the example itself, and 比如说 means the same.",
+  "x": [
+   {
+    "h": "我喜欢水果，比如苹果和香蕉。",
+    "py": "Wǒ xǐhuan shuǐguǒ, bǐrú píngguǒ hé xiāngjiāo.",
+    "en": "I like fruit, for example apples and bananas.",
+    "ch": [
+     "我",
+     "喜欢",
+     "水果，",
+     "比如",
+     "苹果",
+     "和",
+     "香蕉。"
+    ],
+    "chp": [
+     "wǒ",
+     "xǐhuan",
+     "shuǐguǒ",
+     "bǐrú",
+     "píngguǒ",
+     "hé",
+     "xiāngjiāo"
+    ],
+    "g": "比如",
+    "gp": "bǐrú"
+   },
+   {
+    "h": "北京有很多好玩的地方，比如长城。",
+    "py": "Běijīng yǒu hěn duō hǎowán de dìfang, bǐrú chángchéng.",
+    "en": "Beijing has many fun places, for example the Great Wall.",
+    "ch": [
+     "北京",
+     "有",
+     "很多",
+     "好玩",
+     "的",
+     "地方，",
+     "比如",
+     "长城。"
+    ],
+    "chp": [
+     "běijīng",
+     "yǒu",
+     "hěn duō",
+     "hǎowán",
+     "de",
+     "dìfang",
+     "bǐrú",
+     "chángchéng"
+    ],
+    "g": "比如",
+    "gp": "bǐrú"
+   },
+   {
+    "h": "你可以做点运动，比如说跑步。",
+    "py": "Nǐ kěyǐ zuò diǎn yùndòng, bǐrú shuō pǎobù.",
+    "en": "You can do some exercise, for example running.",
+    "ch": [
+     "你",
+     "可以",
+     "做",
+     "点",
+     "运动，",
+     "比如说",
+     "跑步。"
+    ],
+    "chp": [
+     "nǐ",
+     "kěyǐ",
+     "zuò",
+     "diǎn",
+     "yùndòng",
+     "bǐrú shuō",
+     "pǎobù"
+    ],
+    "g": "比如",
+    "gp": "bǐrú"
+   }
+  ],
+  "d": [
+   [
+    "例如",
+    "lìrú"
+   ],
+   [
+    "就是",
+    "jiùshì"
+   ],
+   [
+    "像",
+    "xiàng"
+   ],
+   [
+    "因为",
+    "yīnwèi"
+   ]
+  ]
+ },
+ {
+  "id": "h5-jiran",
+  "lv": 5,
+  "k": [
+   "既然"
+  ],
+  "t": "Since: 既然...就...",
+  "p": "既然 A，就 B",
+  "n": "既然 A，就 B means \"since A (is already so), then B\". A is a fact that both people accept, and B is the conclusion or suggestion that follows.",
+  "x": [
+   {
+    "h": "既然你累了，就早点休息吧。",
+    "py": "Jìrán nǐ lèi le, jiù zǎodiǎn xiūxi ba.",
+    "en": "Since you are tired, get some rest early.",
+    "ch": [
+     "既然",
+     "你",
+     "累",
+     "了，",
+     "就",
+     "早点",
+     "休息",
+     "吧。"
+    ],
+    "chp": [
+     "jìrán",
+     "nǐ",
+     "lèi",
+     "le",
+     "jiù",
+     "zǎodiǎn",
+     "xiūxi",
+     "ba"
+    ],
+    "g": "既然",
+    "gp": "jìrán"
+   },
+   {
+    "h": "既然来了，就多玩几天。",
+    "py": "Jìrán lái le, jiù duō wán jǐtiān.",
+    "en": "Since you have come, stay and play a few more days.",
+    "ch": [
+     "既然",
+     "来",
+     "了，",
+     "就",
+     "多",
+     "玩",
+     "几天。"
+    ],
+    "chp": [
+     "jìrán",
+     "lái",
+     "le",
+     "jiù",
+     "duō",
+     "wán",
+     "jǐtiān"
+    ],
+    "g": "既然",
+    "gp": "jìrán"
+   },
+   {
+    "h": "既然大家都同意，我们就开始吧。",
+    "py": "Jìrán dàjiā dōu tóngyì, wǒmen jiù kāishǐ ba.",
+    "en": "Since everyone agrees, let us begin.",
+    "ch": [
+     "既然",
+     "大家",
+     "都",
+     "同意，",
+     "我们",
+     "就",
+     "开始",
+     "吧。"
+    ],
+    "chp": [
+     "jìrán",
+     "dàjiā",
+     "dōu",
+     "tóngyì",
+     "wǒmen",
+     "jiù",
+     "kāishǐ",
+     "ba"
+    ],
+    "g": "既然",
+    "gp": "jìrán"
+   }
+  ],
+  "d": [
+   [
+    "因为",
+    "yīnwèi"
+   ],
+   [
+    "如果",
+    "rúguǒ"
+   ],
+   [
+    "所以",
+    "suǒyǐ"
+   ],
+   [
+    "只要",
+    "zhǐyào"
+   ]
+  ]
+ },
+ {
+  "id": "h5-yaoshi",
+  "lv": 5,
+  "k": [
+   "要是"
+  ],
+  "t": "If, in speech: 要是...就...",
+  "p": "要是 A，(就) B",
+  "n": "要是 is the spoken version of 如果. 的话 often closes the A part, and 就 starts B.",
+  "x": [
+   {
+    "h": "要是明天下雨，我们就不去了。",
+    "py": "Yàoshi míngtiān xiàyǔ, wǒmen jiù bú qù le.",
+    "en": "If it rains tomorrow, we will not go.",
+    "ch": [
+     "要是",
+     "明天",
+     "下雨，",
+     "我们",
+     "就",
+     "不",
+     "去",
+     "了。"
+    ],
+    "chp": [
+     "yàoshi",
+     "míngtiān",
+     "xiàyǔ",
+     "wǒmen",
+     "jiù",
+     "bú",
+     "qù",
+     "le"
+    ],
+    "g": "要是",
+    "gp": "yàoshi"
+   },
+   {
+    "h": "你要是有问题，就问我。",
+    "py": "Nǐ yàoshi yǒu wèntí, jiù wèn wǒ.",
+    "en": "If you have a question, ask me.",
+    "ch": [
+     "你",
+     "要是",
+     "有",
+     "问题，",
+     "就",
+     "问",
+     "我。"
+    ],
+    "chp": [
+     "nǐ",
+     "yàoshi",
+     "yǒu",
+     "wèntí",
+     "jiù",
+     "wèn",
+     "wǒ"
+    ],
+    "g": "要是",
+    "gp": "yàoshi"
+   },
+   {
+    "h": "要是我有时间的话，就陪你去。",
+    "py": "Yàoshi wǒ yǒu shíjiān de huà, jiù péi nǐ qù.",
+    "en": "If I have time, I will go with you.",
+    "ch": [
+     "要是",
+     "我",
+     "有",
+     "时间",
+     "的话，",
+     "就",
+     "陪",
+     "你",
+     "去。"
+    ],
+    "chp": [
+     "yàoshi",
+     "wǒ",
+     "yǒu",
+     "shíjiān",
+     "de huà",
+     "jiù",
+     "péi",
+     "nǐ",
+     "qù"
+    ],
+    "g": "要是",
+    "gp": "yàoshi"
+   }
+  ],
+  "d": [
+   [
+    "如果",
+    "rúguǒ"
+   ],
+   [
+    "只要",
+    "zhǐyào"
+   ],
+   [
+    "即使",
+    "jíshǐ"
+   ],
+   [
+    "既然",
+    "jìrán"
+   ]
+  ]
+ },
+ {
+  "id": "h5-chaoguo",
+  "lv": 5,
+  "k": [
+   "超过"
+  ],
+  "t": "Exceeding: 超过",
+  "p": "A 超过 B  /  超过 + number",
+  "n": "超过 means \"to exceed, to be more than\". A 超过 B compares two things, and 超过 + number means \"more than\" that amount.",
+  "x": [
+   {
+    "h": "他的成绩超过了我。",
+    "py": "Tā de chéngjì chāoguò le wǒ.",
+    "en": "His results are better than mine.",
+    "ch": [
+     "他",
+     "的",
+     "成绩",
+     "超过",
+     "了",
+     "我。"
+    ],
+    "chp": [
+     "tā",
+     "de",
+     "chéngjì",
+     "chāoguò",
+     "le",
+     "wǒ"
+    ],
+    "g": "超过",
+    "gp": "chāoguò"
+   },
+   {
+    "h": "这个城市的人口超过一千万。",
+    "py": "Zhège chéngshì de rénkǒu chāoguò yì qiānwàn.",
+    "en": "This city has more than ten million people.",
+    "ch": [
+     "这个",
+     "城市",
+     "的",
+     "人口",
+     "超过",
+     "一千万。"
+    ],
+    "chp": [
+     "zhège",
+     "chéngshì",
+     "de",
+     "rénkǒu",
+     "chāoguò",
+     "yì qiānwàn"
+    ],
+    "g": "超过",
+    "gp": "chāoguò"
+   },
+   {
+    "h": "这辆车超过了前面的车。",
+    "py": "Zhè liàng chē chāoguò le qiánmiàn de chē.",
+    "en": "This car overtook the car in front.",
+    "ch": [
+     "这辆",
+     "车",
+     "超过",
+     "了",
+     "前面",
+     "的",
+     "车。"
+    ],
+    "chp": [
+     "zhè liàng",
+     "chē",
+     "chāoguò",
+     "le",
+     "qiánmiàn",
+     "de",
+     "chē"
+    ],
+    "g": "超过",
+    "gp": "chāoguò"
+   }
+  ],
+  "d": [
+   [
+    "比",
+    "bǐ"
+   ],
+   [
+    "更",
+    "gèng"
+   ],
+   [
+    "经过",
+    "jīngguò"
+   ],
+   [
+    "通过",
+    "tōngguò"
+   ]
+  ]
+ },
+ {
+  "id": "h5-anzhao",
+  "lv": 5,
+  "k": [
+   "按照"
+  ],
+  "t": "According to rules: 按照",
+  "p": "按照 + rule / plan，+ action",
+  "n": "按照 means \"in accordance with\". What follows is a rule, plan or instruction that you follow. 根据 gives the basis for a conclusion, while 按照 is for doing something by a standard.",
+  "x": [
+   {
+    "h": "请按照老师说的做。",
+    "py": "Qǐng ànzhào lǎoshī shuō de zuò.",
+    "en": "Please do as the teacher says.",
+    "ch": [
+     "请",
+     "按照",
+     "老师",
+     "说",
+     "的",
+     "做。"
+    ],
+    "chp": [
+     "qǐng",
+     "ànzhào",
+     "lǎoshī",
+     "shuō",
+     "de",
+     "zuò"
+    ],
+    "g": "按照",
+    "gp": "ànzhào"
+   },
+   {
+    "h": "我们按照计划开始工作。",
+    "py": "Wǒmen ànzhào jìhuà kāishǐ gōngzuò.",
+    "en": "We start work according to the plan.",
+    "ch": [
+     "我们",
+     "按照",
+     "计划",
+     "开始",
+     "工作。"
+    ],
+    "chp": [
+     "wǒmen",
+     "ànzhào",
+     "jìhuà",
+     "kāishǐ",
+     "gōngzuò"
+    ],
+    "g": "按照",
+    "gp": "ànzhào"
+   },
+   {
+    "h": "按照规定，这里不能抽烟。",
+    "py": "Ànzhào guīdìng, zhèlǐ bùnéng chōuyān.",
+    "en": "According to the rules, you cannot smoke here.",
+    "ch": [
+     "按照",
+     "规定，",
+     "这里",
+     "不能",
+     "抽烟。"
+    ],
+    "chp": [
+     "ànzhào",
+     "guīdìng",
+     "zhèlǐ",
+     "bùnéng",
+     "chōuyān"
+    ],
+    "g": "按照",
+    "gp": "ànzhào"
+   }
+  ],
+  "d": [
+   [
+    "根据",
+    "gēnjù"
+   ],
+   [
+    "关于",
+    "guānyú"
+   ],
+   [
+    "对于",
+    "duìyú"
+   ],
+   [
+    "跟",
+    "gēn"
+   ]
+  ]
+ },
+ {
+  "id": "h5-zuoyou",
+  "lv": 5,
+  "k": [
+   "左右"
+  ],
+  "t": "About: 左右",
+  "p": "number + 左右",
+  "n": "左右 goes after a number or amount and means \"about, or so\". It is used with times, ages, weights and prices.",
+  "x": [
+   {
+    "h": "他三十岁左右。",
+    "py": "Tā sānshí suì zuǒyòu.",
+    "en": "He is about thirty.",
+    "ch": [
+     "他",
+     "三十岁",
+     "左右。"
+    ],
+    "chp": [
+     "tā",
+     "sānshí suì",
+     "zuǒyòu"
+    ],
+    "g": "左右",
+    "gp": "zuǒyòu"
+   },
+   {
+    "h": "我们七点左右出发。",
+    "py": "Wǒmen qī diǎn zuǒyòu chūfā.",
+    "en": "We set off at about seven.",
+    "ch": [
+     "我们",
+     "七点",
+     "左右",
+     "出发。"
+    ],
+    "chp": [
+     "wǒmen",
+     "qī diǎn",
+     "zuǒyòu",
+     "chūfā"
+    ],
+    "g": "左右",
+    "gp": "zuǒyòu"
+   },
+   {
+    "h": "这件衣服两百块左右。",
+    "py": "Zhè jiàn yīfu liǎngbǎi kuài zuǒyòu.",
+    "en": "This piece of clothing costs about two hundred yuan.",
+    "ch": [
+     "这件",
+     "衣服",
+     "两百块",
+     "左右。"
+    ],
+    "chp": [
+     "zhè jiàn",
+     "yīfu",
+     "liǎngbǎi kuài",
+     "zuǒyòu"
+    ],
+    "g": "左右",
+    "gp": "zuǒyòu"
+   }
+  ],
+  "d": [
+   [
+    "大约",
+    "dàyuē"
+   ],
+   [
+    "几乎",
+    "jīhū"
+   ],
+   [
+    "差不多",
+    "chàbuduō"
+   ],
+   [
+    "一共",
+    "yígòng"
+   ]
+  ]
+ },
+ {
+  "id": "h5-suizhe",
+  "lv": 5,
+  "k": [
+   "随着"
+  ],
+  "t": "As things change: 随着",
+  "p": "随着 + change，+ result",
+  "n": "随着 means \"along with, as\". It names a change or development, and the main clause tells what changes with it.",
+  "x": [
+   {
+    "h": "随着天气变冷，人们穿得越来越多。",
+    "py": "Suízhe tiānqì biàn lěng, rénmen chuān de yuèláiyuè duō.",
+    "en": "As the weather gets colder, people wear more and more.",
+    "ch": [
+     "随着",
+     "天气",
+     "变",
+     "冷，",
+     "人们",
+     "穿",
+     "得",
+     "越来越",
+     "多。"
+    ],
+    "chp": [
+     "suízhe",
+     "tiānqì",
+     "biàn",
+     "lěng",
+     "rénmen",
+     "chuān",
+     "de",
+     "yuèláiyuè",
+     "duō"
+    ],
+    "g": "随着",
+    "gp": "suízhe"
+   },
+   {
+    "h": "随着经济发展，生活越来越好。",
+    "py": "Suízhe jīngjì fāzhǎn, shēnghuó yuèláiyuè hǎo.",
+    "en": "As the economy develops, life gets better and better.",
+    "ch": [
+     "随着",
+     "经济",
+     "发展，",
+     "生活",
+     "越来越",
+     "好。"
+    ],
+    "chp": [
+     "suízhe",
+     "jīngjì",
+     "fāzhǎn",
+     "shēnghuó",
+     "yuèláiyuè",
+     "hǎo"
+    ],
+    "g": "随着",
+    "gp": "suízhe"
+   },
+   {
+    "h": "随着时间过去，他慢慢忘了这件事。",
+    "py": "Suízhe shíjiān guòqù, tā mànmàn wàng le zhè jiàn shì.",
+    "en": "As time passed, he slowly forgot about it.",
+    "ch": [
+     "随着",
+     "时间",
+     "过去，",
+     "他",
+     "慢慢",
+     "忘",
+     "了",
+     "这件",
+     "事。"
+    ],
+    "chp": [
+     "suízhe",
+     "shíjiān",
+     "guòqù",
+     "tā",
+     "mànmàn",
+     "wàng",
+     "le",
+     "zhè jiàn",
+     "shì"
+    ],
+    "g": "随着",
+    "gp": "suízhe"
+   }
+  ],
+  "d": [
+   [
+    "跟着",
+    "gēnzhe"
+   ],
+   [
+    "因为",
+    "yīnwèi"
+   ],
+   [
+    "通过",
+    "tōngguò"
+   ],
+   [
+    "一边",
+    "yìbiān"
+   ]
+  ]
+ },
+ {
+  "id": "h5-zhihao",
+  "lv": 5,
+  "k": [
+   "只好"
+  ],
+  "t": "No other choice: 只好",
+  "p": "只好 + verb",
+  "n": "只好 means \"have no choice but to\". The speaker does something unwillingly because there is no better option, usually after a problem has come up.",
+  "x": [
+   {
+    "h": "没有车了，我们只好走路回家。",
+    "py": "Méiyǒu chē le, wǒmen zhǐhǎo zǒulù huíjiā.",
+    "en": "There were no more cars, so we had to walk home.",
+    "ch": [
+     "没有",
+     "车",
+     "了，",
+     "我们",
+     "只好",
+     "走路",
+     "回家。"
+    ],
+    "chp": [
+     "méiyǒu",
+     "chē",
+     "le",
+     "wǒmen",
+     "zhǐhǎo",
+     "zǒulù",
+     "huíjiā"
+    ],
+    "g": "只好",
+    "gp": "zhǐhǎo"
+   },
+   {
+    "h": "他生病了，只好请假。",
+    "py": "Tā shēngbìng le, zhǐhǎo qǐngjià.",
+    "en": "He was ill, so he had to take leave.",
+    "ch": [
+     "他",
+     "生病",
+     "了，",
+     "只好",
+     "请假。"
+    ],
+    "chp": [
+     "tā",
+     "shēngbìng",
+     "le",
+     "zhǐhǎo",
+     "qǐngjià"
+    ],
+    "g": "只好",
+    "gp": "zhǐhǎo"
+   },
+   {
+    "h": "太晚了，我只好明天再去。",
+    "py": "Tài wǎn le, wǒ zhǐhǎo míngtiān zài qù.",
+    "en": "It is too late, so I will have to go tomorrow.",
+    "ch": [
+     "太",
+     "晚",
+     "了，",
+     "我",
+     "只好",
+     "明天",
+     "再",
+     "去。"
+    ],
+    "chp": [
+     "tài",
+     "wǎn",
+     "le",
+     "wǒ",
+     "zhǐhǎo",
+     "míngtiān",
+     "zài",
+     "qù"
+    ],
+    "g": "只好",
+    "gp": "zhǐhǎo"
+   }
+  ],
+  "d": [
+   [
+    "只有",
+    "zhǐyǒu"
+   ],
+   [
+    "只要",
+    "zhǐyào"
+   ],
+   [
+    "一定",
+    "yídìng"
+   ],
+   [
+    "必须",
+    "bìxū"
+   ]
+  ]
+ },
+ {
+  "id": "h5-laibuji",
+  "lv": 5,
+  "k": [
+   "来不及",
+   "来得及"
+  ],
+  "t": "In time or not: 来得及 / 来不及",
+  "p": "来得及 / 来不及 + verb",
+  "n": "来得及 means \"there is still time to\" and 来不及 means \"there is not enough time to\". They are potential forms, so you cannot say 不来得及.",
+  "x": [
+   {
+    "h": "现在去还来得及。",
+    "py": "Xiànzài qù hái láidejí.",
+    "en": "If you go now, there is still time.",
+    "ch": [
+     "现在",
+     "去",
+     "还",
+     "来得及。"
+    ],
+    "chp": [
+     "xiànzài",
+     "qù",
+     "hái",
+     "láidejí"
+    ],
+    "g": "来得及",
+    "gp": "láidejí"
+   },
+   {
+    "h": "太晚了，我来不及吃早饭。",
+    "py": "Tài wǎn le, wǒ láibují chī zǎofàn.",
+    "en": "It is too late, and I have no time for breakfast.",
+    "ch": [
+     "太",
+     "晚",
+     "了，",
+     "我",
+     "来不及",
+     "吃",
+     "早饭。"
+    ],
+    "chp": [
+     "tài",
+     "wǎn",
+     "le",
+     "wǒ",
+     "láibují",
+     "chī",
+     "zǎofàn"
+    ],
+    "g": "来不及",
+    "gp": "láibují"
+   },
+   {
+    "h": "你快一点，不然就来不及了。",
+    "py": "Nǐ kuài yìdiǎn, bùrán jiù láibují le.",
+    "en": "Be quick, or there will not be time.",
+    "ch": [
+     "你",
+     "快",
+     "一点，",
+     "不然",
+     "就",
+     "来不及",
+     "了。"
+    ],
+    "chp": [
+     "nǐ",
+     "kuài",
+     "yìdiǎn",
+     "bùrán",
+     "jiù",
+     "láibují",
+     "le"
+    ],
+    "g": "来不及",
+    "gp": "láibují"
+   }
+  ],
+  "d": [
+   [
+    "赶不上",
+    "gǎnbushàng"
+   ],
+   [
+    "没时间",
+    "méishíjiān"
+   ],
+   [
+    "马上",
+    "mǎshàng"
+   ],
+   [
+    "来",
+    "lái"
+   ]
+  ]
+ },
+ {
+  "id": "h5-shouxian",
+  "lv": 5,
+  "k": [
+   "首先",
+   "其次"
+  ],
+  "t": "Listing steps: 首先...其次...最后",
+  "p": "首先 A，其次 B，最后 C",
+  "n": "首先, 其次 and 最后 mean \"first, second, finally\" and put ideas or steps in order. They are a little more formal than 先...然后....",
+  "x": [
+   {
+    "h": "首先，我们要认真看书。",
+    "py": "Shǒuxiān, wǒmen yào rènzhēn kànshū.",
+    "en": "First, we need to read carefully.",
+    "ch": [
+     "首先，",
+     "我们",
+     "要",
+     "认真",
+     "看书。"
+    ],
+    "chp": [
+     "shǒuxiān",
+     "wǒmen",
+     "yào",
+     "rènzhēn",
+     "kànshū"
+    ],
+    "g": "首先",
+    "gp": "shǒuxiān"
+   },
+   {
+    "h": "首先洗手，其次准备食物，最后开始吃饭。",
+    "py": "Shǒuxiān xǐshǒu, qícì zhǔnbèi shíwù, zuìhòu kāishǐ chīfàn.",
+    "en": "First wash your hands, then prepare the food, and last start eating.",
+    "ch": [
+     "首先",
+     "洗手，",
+     "其次",
+     "准备",
+     "食物，",
+     "最后",
+     "开始",
+     "吃饭。"
+    ],
+    "chp": [
+     "shǒuxiān",
+     "xǐshǒu",
+     "qícì",
+     "zhǔnbèi",
+     "shíwù",
+     "zuìhòu",
+     "kāishǐ",
+     "chīfàn"
+    ],
+    "g": "其次",
+    "gp": "qícì"
+   },
+   {
+    "h": "学好中文，首先要多听，其次要多说。",
+    "py": "Xuéhǎo zhōngwén, shǒuxiān yào duō tīng, qícì yào duō shuō.",
+    "en": "To learn Chinese well, first listen a lot, and second speak a lot.",
+    "ch": [
+     "学好",
+     "中文，",
+     "首先",
+     "要",
+     "多",
+     "听，",
+     "其次",
+     "要",
+     "多",
+     "说。"
+    ],
+    "chp": [
+     "xuéhǎo",
+     "zhōngwén",
+     "shǒuxiān",
+     "yào",
+     "duō",
+     "tīng",
+     "qícì",
+     "yào",
+     "duō",
+     "shuō"
+    ],
+    "g": "首先",
+    "gp": "shǒuxiān"
+   }
+  ],
+  "d": [
+   [
+    "先",
+    "xiān"
+   ],
+   [
+    "然后",
+    "ránhòu"
+   ],
+   [
+    "最后",
+    "zuìhòu"
+   ],
+   [
+    "一边",
+    "yìbiān"
+   ]
+  ]
+ },
+ {
+  "id": "h5-baifenzhi",
+  "lv": 5,
+  "k": [
+   "百分之"
+  ],
+  "t": "Percentages: 百分之",
+  "p": "百分之 + number",
+  "n": "百分之 + number means \"number per cent\": 百分之五十 is 50%. Fractions work the same way: 三分之一 is one third.",
+  "x": [
+   {
+    "h": "这个班百分之八十是女生。",
+    "py": "Zhège bān bǎifēnzhī bāshí shì nǚshēng.",
+    "en": "Eighty per cent of this class are girls.",
+    "ch": [
+     "这个",
+     "班",
+     "百分之八十",
+     "是",
+     "女生。"
+    ],
+    "chp": [
+     "zhège",
+     "bān",
+     "bǎifēnzhī bāshí",
+     "shì",
+     "nǚshēng"
+    ],
+    "g": "百分之",
+    "gp": "bǎifēnzhī"
+   },
+   {
+    "h": "今天百分之九十的人来了。",
+    "py": "Jīntiān bǎifēnzhī jiǔshí de rén lái le.",
+    "en": "Ninety per cent of the people came today.",
+    "ch": [
+     "今天",
+     "百分之九十",
+     "的",
+     "人",
+     "来",
+     "了。"
+    ],
+    "chp": [
+     "jīntiān",
+     "bǎifēnzhī jiǔshí",
+     "de",
+     "rén",
+     "lái",
+     "le"
+    ],
+    "g": "百分之",
+    "gp": "bǎifēnzhī"
+   },
+   {
+    "h": "地球上百分之七十是海洋。",
+    "py": "Dìqiúshàng bǎifēnzhī qīshí shì hǎiyáng.",
+    "en": "Seventy per cent of the Earth is ocean.",
+    "ch": [
+     "地球上",
+     "百分之七十",
+     "是",
+     "海洋。"
+    ],
+    "chp": [
+     "dìqiúshàng",
+     "bǎifēnzhī qīshí",
+     "shì",
+     "hǎiyáng"
+    ],
+    "g": "百分之",
+    "gp": "bǎifēnzhī"
+   }
+  ],
+  "d": [
+   [
+    "一半",
+    "yíbàn"
+   ],
+   [
+    "三分之一",
+    "sānfēnzhīyī"
+   ],
+   [
+    "左右",
+    "zuǒyòu"
+   ],
+   [
+    "倍",
+    "bèi"
+   ]
+  ]
+ },
+ {
+  "id": "h4-gengju",
+  "lv": 6,
+  "k": [
+   "根据"
+  ],
+  "t": "According to with 根据",
+  "p": "根据 + source，+ statement",
+  "n": "根据 introduces the source or evidence behind a statement: \"according to / based on\".",
+  "x": [
+   {
+    "h": "根据天气预报，明天会下雨。",
+    "py": "Gēnjù tiānqì yùbào, míngtiān huì xiàyǔ.",
+    "en": "According to the weather forecast, it will rain tomorrow.",
+    "ch": [
+     "根据",
+     "天气",
+     "预报，",
+     "明天",
+     "会",
+     "下雨。"
+    ],
+    "chp": [
+     "gēnjù",
+     "tiānqì",
+     "yùbào",
+     "míngtiān",
+     "huì",
+     "xiàyǔ"
+    ],
+    "g": "根据",
+    "gp": "gēnjù"
+   },
+   {
+    "h": "根据老师说的，明天考试。",
+    "py": "Gēnjù lǎoshī shuō de, míngtiān kǎoshì.",
+    "en": "According to the teacher, there is an exam tomorrow.",
+    "ch": [
+     "根据",
+     "老师",
+     "说",
+     "的，",
+     "明天",
+     "考试。"
+    ],
+    "chp": [
+     "gēnjù",
+     "lǎoshī",
+     "shuō",
+     "de",
+     "míngtiān",
+     "kǎoshì"
+    ],
+    "g": "根据",
+    "gp": "gēnjù"
+   },
+   {
+    "h": "根据地图，银行在左边。",
+    "py": "Gēnjù dìtú, yínháng zài zuǒbiān.",
+    "en": "According to the map, the bank is on the left.",
+    "ch": [
+     "根据",
+     "地图，",
+     "银行",
+     "在",
+     "左边。"
+    ],
+    "chp": [
+     "gēnjù",
+     "dìtú",
+     "yínháng",
+     "zài",
+     "zuǒbiān"
+    ],
+    "g": "根据",
+    "gp": "gēnjù"
+   }
+  ],
+  "d": [
+   [
+    "关于",
+    "guānyú"
+   ],
+   [
+    "除了",
+    "chúle"
+   ],
+   [
+    "为了",
+    "wèile"
+   ]
+  ]
+ },
+ {
+  "id": "h4-lian",
+  "lv": 6,
+  "k": [
+   "连"
+  ],
+  "t": "连...都 / 也...",
+  "p": "连 + noun + 都 / 也 + verb",
+  "n": "连...都... means \"even\". It stresses an extreme example to show that everything else is also true (or, with a negative, not true).",
+  "x": [
+   {
+    "h": "他连饭都没吃。",
+    "py": "Tā lián fàn dōu méi chī.",
+    "en": "He did not even eat.",
+    "ch": [
+     "他",
+     "连",
+     "饭",
+     "都",
+     "没",
+     "吃。"
+    ],
+    "chp": [
+     "tā",
+     "lián",
+     "fàn",
+     "dōu",
+     "méi",
+     "chī"
+    ],
+    "g": "连",
+    "gp": "lián"
+   },
+   {
+    "h": "我连他的名字都不知道。",
+    "py": "Wǒ lián tā de míngzi dōu bù zhīdao.",
+    "en": "I don't even know his name.",
+    "ch": [
+     "我",
+     "连",
+     "他",
+     "的",
+     "名字",
+     "都",
+     "不",
+     "知道。"
+    ],
+    "chp": [
+     "wǒ",
+     "lián",
+     "tā",
+     "de",
+     "míngzi",
+     "dōu",
+     "bù",
+     "zhīdao"
+    ],
+    "g": "连",
+    "gp": "lián"
+   },
+   {
+    "h": "连小孩子都知道。",
+    "py": "Lián xiǎo háizi dōu zhīdao.",
+    "en": "Even small children know.",
+    "ch": [
+     "连",
+     "小",
+     "孩子",
+     "都",
+     "知道。"
+    ],
+    "chp": [
+     "lián",
+     "xiǎo",
+     "háizi",
+     "dōu",
+     "zhīdao"
+    ],
+    "g": "连",
+    "gp": "lián"
+   }
+  ],
+  "d": [
+   [
+    "就",
+    "jiù"
+   ],
+   [
+    "才",
+    "cái"
+   ],
+   [
+    "也",
+    "yě"
+   ]
+  ]
+ },
+ {
+  "id": "h6-haoxiang",
+  "lv": 6,
+  "k": [
+   "好像"
+  ],
+  "t": "It seems: 好像",
+  "p": "好像 + clause  /  好像...一样",
+  "n": "好像 means \"it seems that\" or \"it looks as if\". It is a guess based on what you see or hear. 好像...一样 means \"just as if\".",
+  "x": [
+   {
+    "h": "他好像不太高兴。",
+    "py": "Tā hǎoxiàng bú tài gāoxìng.",
+    "en": "He does not seem very happy.",
+    "ch": [
+     "他",
+     "好像",
+     "不",
+     "太",
+     "高兴。"
+    ],
+    "chp": [
+     "tā",
+     "hǎoxiàng",
+     "bú",
+     "tài",
+     "gāoxìng"
+    ],
+    "g": "好像",
+    "gp": "hǎoxiàng"
+   },
+   {
+    "h": "外面好像下雨了。",
+    "py": "Wàimiàn hǎoxiàng xiàyǔ le.",
+    "en": "It looks like it is raining outside.",
+    "ch": [
+     "外面",
+     "好像",
+     "下雨",
+     "了。"
+    ],
+    "chp": [
+     "wàimiàn",
+     "hǎoxiàng",
+     "xiàyǔ",
+     "le"
+    ],
+    "g": "好像",
+    "gp": "hǎoxiàng"
+   },
+   {
+    "h": "她好像什么都知道一样。",
+    "py": "Tā hǎoxiàng shénme dōu zhīdào yíyàng.",
+    "en": "She acts as if she knows everything.",
+    "ch": [
+     "她",
+     "好像",
+     "什么",
+     "都",
+     "知道",
+     "一样。"
+    ],
+    "chp": [
+     "tā",
+     "hǎoxiàng",
+     "shénme",
+     "dōu",
+     "zhīdào",
+     "yíyàng"
+    ],
+    "g": "好像",
+    "gp": "hǎoxiàng"
+   }
+  ],
+  "d": [
+   [
+    "像",
+    "xiàng"
+   ],
+   [
+    "可能",
+    "kěnéng"
+   ],
+   [
+    "一样",
+    "yíyàng"
+   ],
+   [
+    "也许",
+    "yěxǔ"
+   ]
+  ]
+ },
+ {
+  "id": "h6-daodi",
+  "lv": 6,
+  "k": [
+   "到底"
+  ],
+  "t": "On earth, really: 到底",
+  "p": "question + 到底 ...？",
+  "n": "到底 in a question means \"on earth\" or \"exactly\" and presses for a real answer. In a statement it means \"in the end\".",
+  "x": [
+   {
+    "h": "你到底想吃什么？",
+    "py": "Nǐ dàodǐ xiǎng chī shénme?",
+    "en": "What on earth do you want to eat?",
+    "ch": [
+     "你",
+     "到底",
+     "想",
+     "吃",
+     "什么？"
+    ],
+    "chp": [
+     "nǐ",
+     "dàodǐ",
+     "xiǎng",
+     "chī",
+     "shénme"
+    ],
+    "g": "到底",
+    "gp": "dàodǐ"
+   },
+   {
+    "h": "他到底来不来？",
+    "py": "Tā dàodǐ lái bù lái?",
+    "en": "Is he coming or not?",
+    "ch": [
+     "他",
+     "到底",
+     "来",
+     "不",
+     "来？"
+    ],
+    "chp": [
+     "tā",
+     "dàodǐ",
+     "lái",
+     "bù",
+     "lái"
+    ],
+    "g": "到底",
+    "gp": "dàodǐ"
+   },
+   {
+    "h": "这到底是怎么回事？",
+    "py": "Zhè dàodǐ shì zěnme huíshì?",
+    "en": "What on earth is going on?",
+    "ch": [
+     "这",
+     "到底",
+     "是",
+     "怎么",
+     "回事？"
+    ],
+    "chp": [
+     "zhè",
+     "dàodǐ",
+     "shì",
+     "zěnme",
+     "huíshì"
+    ],
+    "g": "到底",
+    "gp": "dàodǐ"
+   }
+  ],
+  "d": [
+   [
+    "终于",
+    "zhōngyú"
+   ],
+   [
+    "其实",
+    "qíshí"
+   ],
+   [
+    "一定",
+    "yídìng"
+   ],
+   [
+    "难道",
+    "nándào"
+   ]
+  ]
+ },
+ {
+  "id": "h6-conglai",
+  "lv": 6,
+  "k": [
+   "从来"
+  ],
+  "t": "Never, ever: 从来",
+  "p": "从来 + 不 / 没(有) + verb",
+  "n": "从来 means \"all along, up to now\". With 不 it says \"never\" as a habit, and with 没(有) it says \"never so far\".",
+  "x": [
+   {
+    "h": "我从来不喝咖啡。",
+    "py": "Wǒ cónglái bù hē kāfēi.",
+    "en": "I never drink coffee.",
+    "ch": [
+     "我",
+     "从来",
+     "不",
+     "喝",
+     "咖啡。"
+    ],
+    "chp": [
+     "wǒ",
+     "cónglái",
+     "bù",
+     "hē",
+     "kāfēi"
+    ],
+    "g": "从来",
+    "gp": "cónglái"
+   },
+   {
+    "h": "他从来没去过中国。",
+    "py": "Tā cónglái méi qù guo zhōngguó.",
+    "en": "He has never been to China.",
+    "ch": [
+     "他",
+     "从来",
+     "没",
+     "去",
+     "过",
+     "中国。"
+    ],
+    "chp": [
+     "tā",
+     "cónglái",
+     "méi",
+     "qù",
+     "guo",
+     "zhōngguó"
+    ],
+    "g": "从来",
+    "gp": "cónglái"
+   },
+   {
+    "h": "她从来不迟到。",
+    "py": "Tā cónglái bù chídào.",
+    "en": "She is never late.",
+    "ch": [
+     "她",
+     "从来",
+     "不",
+     "迟到。"
+    ],
+    "chp": [
+     "tā",
+     "cónglái",
+     "bù",
+     "chídào"
+    ],
+    "g": "从来",
+    "gp": "cónglái"
+   }
+  ],
+  "d": [
+   [
+    "一直",
+    "yìzhí"
+   ],
+   [
+    "永远",
+    "yǒngyuǎn"
+   ],
+   [
+    "经常",
+    "jīngcháng"
+   ],
+   [
+    "总是",
+    "zǒngshì"
+   ]
+  ]
+ },
+ {
+  "id": "h6-zhishao",
+  "lv": 6,
+  "k": [
+   "至少"
+  ],
+  "t": "At least: 至少",
+  "p": "至少 + number / verb",
+  "n": "至少 means \"at least\". It goes before the amount or the verb. Its opposite is 最多, \"at most\".",
+  "x": [
+   {
+    "h": "这本书至少有三百页。",
+    "py": "Zhè běn shū zhìshǎo yǒu sānbǎi yè.",
+    "en": "This book has at least three hundred pages.",
+    "ch": [
+     "这本",
+     "书",
+     "至少",
+     "有",
+     "三百页。"
+    ],
+    "chp": [
+     "zhè běn",
+     "shū",
+     "zhìshǎo",
+     "yǒu",
+     "sānbǎi yè"
+    ],
+    "g": "至少",
+    "gp": "zhìshǎo"
+   },
+   {
+    "h": "你至少应该打个电话。",
+    "py": "Nǐ zhìshǎo yīnggāi dǎ ge diànhuà.",
+    "en": "You should at least make a call.",
+    "ch": [
+     "你",
+     "至少",
+     "应该",
+     "打",
+     "个",
+     "电话。"
+    ],
+    "chp": [
+     "nǐ",
+     "zhìshǎo",
+     "yīnggāi",
+     "dǎ",
+     "ge",
+     "diànhuà"
+    ],
+    "g": "至少",
+    "gp": "zhìshǎo"
+   },
+   {
+    "h": "他每天至少睡八个小时。",
+    "py": "Tā měitiān zhìshǎo shuì bā ge xiǎoshí.",
+    "en": "He sleeps at least eight hours a day.",
+    "ch": [
+     "他",
+     "每天",
+     "至少",
+     "睡",
+     "八个",
+     "小时。"
+    ],
+    "chp": [
+     "tā",
+     "měitiān",
+     "zhìshǎo",
+     "shuì",
+     "bā ge",
+     "xiǎoshí"
+    ],
+    "g": "至少",
+    "gp": "zhìshǎo"
+   }
+  ],
+  "d": [
+   [
+    "最多",
+    "zuìduō"
+   ],
+   [
+    "大约",
+    "dàyuē"
+   ],
+   [
+    "一共",
+    "yígòng"
+   ],
+   [
+    "差不多",
+    "chàbuduō"
+   ]
+  ]
+ },
+ {
+  "id": "h6-nandao",
+  "lv": 6,
+  "k": [
+   "难道"
+  ],
+  "t": "Surely not: 难道...吗？",
+  "p": "难道 + statement + 吗？",
+  "n": "难道 makes a question sound like \"surely not\" or \"could it be that...?\". It shows surprise or doubt, and the speaker thinks the answer is obvious. 吗 usually ends the sentence.",
+  "x": [
+   {
+    "h": "难道你不知道吗？",
+    "py": "Nándào nǐ bù zhīdào ma?",
+    "en": "Surely you know?",
+    "ch": [
+     "难道",
+     "你",
+     "不",
+     "知道",
+     "吗？"
+    ],
+    "chp": [
+     "nándào",
+     "nǐ",
+     "bù",
+     "zhīdào",
+     "ma"
+    ],
+    "g": "难道",
+    "gp": "nándào"
+   },
+   {
+    "h": "难道他忘了吗？",
+    "py": "Nándào tā wàng le ma?",
+    "en": "Could he have forgotten?",
+    "ch": [
+     "难道",
+     "他",
+     "忘",
+     "了",
+     "吗？"
+    ],
+    "chp": [
+     "nándào",
+     "tā",
+     "wàng",
+     "le",
+     "ma"
+    ],
+    "g": "难道",
+    "gp": "nándào"
+   },
+   {
+    "h": "难道这就是你的办法吗？",
+    "py": "Nándào zhè jiùshì nǐ de bànfǎ ma?",
+    "en": "Is this really your solution?",
+    "ch": [
+     "难道",
+     "这",
+     "就是",
+     "你",
+     "的",
+     "办法",
+     "吗？"
+    ],
+    "chp": [
+     "nándào",
+     "zhè",
+     "jiùshì",
+     "nǐ",
+     "de",
+     "bànfǎ",
+     "ma"
+    ],
+    "g": "难道",
+    "gp": "nándào"
+   }
+  ],
+  "d": [
+   [
+    "到底",
+    "dàodǐ"
+   ],
+   [
+    "为什么",
+    "wèishénme"
+   ],
+   [
+    "怎么",
+    "zěnme"
+   ],
+   [
+    "是不是",
+    "shìbushì"
+   ]
+  ]
+ },
+ {
+  "id": "h6-shi",
+  "lv": 6,
+  "k": [
+   "使"
+  ],
+  "t": "Making something happen: 使",
+  "p": "A 使 B + verb / adjective",
+  "n": "使 means \"to make, to cause\". The thing before it causes a result for the person after it. It is more formal than 让 and suits a cause that is not a person.",
+  "x": [
+   {
+    "h": "这个消息使我很高兴。",
+    "py": "Zhège xiāoxi shǐ wǒ hěn gāoxìng.",
+    "en": "This news made me very happy.",
+    "ch": [
+     "这个",
+     "消息",
+     "使",
+     "我",
+     "很",
+     "高兴。"
+    ],
+    "chp": [
+     "zhège",
+     "xiāoxi",
+     "shǐ",
+     "wǒ",
+     "hěn",
+     "gāoxìng"
+    ],
+    "g": "使",
+    "gp": "shǐ"
+   },
+   {
+    "h": "运动使人健康。",
+    "py": "Yùndòng shǐ rén jiànkāng.",
+    "en": "Exercise makes people healthy.",
+    "ch": [
+     "运动",
+     "使",
+     "人",
+     "健康。"
+    ],
+    "chp": [
+     "yùndòng",
+     "shǐ",
+     "rén",
+     "jiànkāng"
+    ],
+    "g": "使",
+    "gp": "shǐ"
+   },
+   {
+    "h": "他的话使大家很感动。",
+    "py": "Tā de huà shǐ dàjiā hěn gǎndòng.",
+    "en": "His words moved everyone.",
+    "ch": [
+     "他",
+     "的",
+     "话",
+     "使",
+     "大家",
+     "很",
+     "感动。"
+    ],
+    "chp": [
+     "tā",
+     "de",
+     "huà",
+     "shǐ",
+     "dàjiā",
+     "hěn",
+     "gǎndòng"
+    ],
+    "g": "使",
+    "gp": "shǐ"
+   }
+  ],
+  "d": [
+   [
+    "让",
+    "ràng"
+   ],
+   [
+    "叫",
+    "jiào"
+   ],
+   [
+    "被",
+    "bèi"
+   ],
+   [
+    "把",
+    "bǎ"
+   ]
+  ]
+ },
+ {
+  "id": "h6-fouze",
+  "lv": 6,
+  "k": [
+   "否则"
+  ],
+  "t": "Otherwise: 否则",
+  "p": "A，否则 B",
+  "n": "否则 means \"otherwise, if not\". It follows a statement or a rule and shows a bad result if that is not done. It is more formal than 不然.",
+  "x": [
+   {
+    "h": "你要早点睡，否则明天会很累。",
+    "py": "Nǐ yào zǎodiǎn shuì, fǒuzé míngtiān huì hěn lèi.",
+    "en": "Go to bed early, otherwise you will be tired tomorrow.",
+    "ch": [
+     "你",
+     "要",
+     "早点",
+     "睡，",
+     "否则",
+     "明天",
+     "会",
+     "很",
+     "累。"
+    ],
+    "chp": [
+     "nǐ",
+     "yào",
+     "zǎodiǎn",
+     "shuì",
+     "fǒuzé",
+     "míngtiān",
+     "huì",
+     "hěn",
+     "lèi"
+    ],
+    "g": "否则",
+    "gp": "fǒuzé"
+   },
+   {
+    "h": "快走吧，否则我们要迟到了。",
+    "py": "Kuài zǒu ba, fǒuzé wǒmen yào chídào le.",
+    "en": "Hurry up, or we will be late.",
+    "ch": [
+     "快",
+     "走",
+     "吧，",
+     "否则",
+     "我们",
+     "要",
+     "迟到",
+     "了。"
+    ],
+    "chp": [
+     "kuài",
+     "zǒu",
+     "ba",
+     "fǒuzé",
+     "wǒmen",
+     "yào",
+     "chídào",
+     "le"
+    ],
+    "g": "否则",
+    "gp": "fǒuzé"
+   },
+   {
+    "h": "一定要带钥匙，否则进不了门。",
+    "py": "Yídìng yào dài yàoshi, fǒuzé jìn bùliǎo mén.",
+    "en": "Be sure to take the key, or you will not get in.",
+    "ch": [
+     "一定",
+     "要",
+     "带",
+     "钥匙，",
+     "否则",
+     "进",
+     "不了",
+     "门。"
+    ],
+    "chp": [
+     "yídìng",
+     "yào",
+     "dài",
+     "yàoshi",
+     "fǒuzé",
+     "jìn",
+     "bùliǎo",
+     "mén"
+    ],
+    "g": "否则",
+    "gp": "fǒuzé"
+   }
+  ],
+  "d": [
+   [
+    "不然",
+    "bùrán"
+   ],
+   [
+    "如果",
+    "rúguǒ"
+   ],
+   [
+    "然后",
+    "ránhòu"
+   ],
+   [
+    "可是",
+    "kěshì"
+   ]
+  ]
+ },
+ {
+  "id": "h6-reng",
+  "lv": 6,
+  "k": [
+   "仍然"
+  ],
+  "t": "Still: 仍然",
+  "p": "仍然 + verb",
+  "n": "仍然 means \"still\" in a formal, written way. It says a situation has not changed despite time or difficulty. In speech 还 or 还是 is more common.",
+  "x": [
+   {
+    "h": "过了二十年，他仍然住在这里。",
+    "py": "Guò le èrshínián, tā réngrán zhù zài zhèlǐ.",
+    "en": "Twenty years on, he still lives here.",
+    "ch": [
+     "过",
+     "了",
+     "二十年，",
+     "他",
+     "仍然",
+     "住",
+     "在",
+     "这里。"
+    ],
+    "chp": [
+     "guò",
+     "le",
+     "èrshínián",
+     "tā",
+     "réngrán",
+     "zhù",
+     "zài",
+     "zhèlǐ"
+    ],
+    "g": "仍然",
+    "gp": "réngrán"
+   },
+   {
+    "h": "虽然很难，他仍然没有放弃。",
+    "py": "Suīrán hěn nán, tā réngrán méiyǒu fàngqì.",
+    "en": "Although it is hard, he has still not given up.",
+    "ch": [
+     "虽然",
+     "很",
+     "难，",
+     "他",
+     "仍然",
+     "没有",
+     "放弃。"
+    ],
+    "chp": [
+     "suīrán",
+     "hěn",
+     "nán",
+     "tā",
+     "réngrán",
+     "méiyǒu",
+     "fàngqì"
+    ],
+    "g": "仍然",
+    "gp": "réngrán"
+   },
+   {
+    "h": "天已经黑了，他仍然在工作。",
+    "py": "Tiān yǐjīng hēi le, tā réngrán zài gōngzuò.",
+    "en": "It was already dark, and he was still working.",
+    "ch": [
+     "天",
+     "已经",
+     "黑",
+     "了，",
+     "他",
+     "仍然",
+     "在",
+     "工作。"
+    ],
+    "chp": [
+     "tiān",
+     "yǐjīng",
+     "hēi",
+     "le",
+     "tā",
+     "réngrán",
+     "zài",
+     "gōngzuò"
+    ],
+    "g": "仍然",
+    "gp": "réngrán"
+   }
+  ],
+  "d": [
+   [
+    "还",
+    "hái"
+   ],
+   [
+    "还是",
+    "háishi"
+   ],
+   [
+    "一直",
+    "yìzhí"
+   ],
+   [
+    "已经",
+    "yǐjīng"
+   ]
+  ]
+ },
+ {
+  "id": "h6-shoudao",
+  "lv": 6,
+  "k": [
+   "受到"
+  ],
+  "t": "Receiving: 受到",
+  "p": "受到 + noun",
+  "n": "受到 means \"to receive, to be given\" something that comes from others, such as attention, help, a welcome or criticism. A noun or noun phrase follows.",
+  "x": [
+   {
+    "h": "他受到了大家的欢迎。",
+    "py": "Tā shòudào le dàjiā de huānyíng.",
+    "en": "He was welcomed by everyone.",
+    "ch": [
+     "他",
+     "受到",
+     "了",
+     "大家",
+     "的",
+     "欢迎。"
+    ],
+    "chp": [
+     "tā",
+     "shòudào",
+     "le",
+     "dàjiā",
+     "de",
+     "huānyíng"
+    ],
+    "g": "受到",
+    "gp": "shòudào"
+   },
+   {
+    "h": "这个问题受到很多人的关心。",
+    "py": "Zhège wèntí shòudào hěn duō rén de guānxīn.",
+    "en": "Many people care about this problem.",
+    "ch": [
+     "这个",
+     "问题",
+     "受到",
+     "很多",
+     "人",
+     "的",
+     "关心。"
+    ],
+    "chp": [
+     "zhège",
+     "wèntí",
+     "shòudào",
+     "hěn duō",
+     "rén",
+     "de",
+     "guānxīn"
+    ],
+    "g": "受到",
+    "gp": "shòudào"
+   },
+   {
+    "h": "她工作很努力，受到了表扬。",
+    "py": "Tā gōngzuò hěn nǔlì, shòudào le biǎoyáng.",
+    "en": "She works hard and was praised.",
+    "ch": [
+     "她",
+     "工作",
+     "很",
+     "努力，",
+     "受到",
+     "了",
+     "表扬。"
+    ],
+    "chp": [
+     "tā",
+     "gōngzuò",
+     "hěn",
+     "nǔlì",
+     "shòudào",
+     "le",
+     "biǎoyáng"
+    ],
+    "g": "受到",
+    "gp": "shòudào"
+   }
+  ],
+  "d": [
+   [
+    "得到",
+    "dédào"
+   ],
+   [
+    "被",
+    "bèi"
+   ],
+   [
+    "接受",
+    "jiēshòu"
+   ],
+   [
+    "受伤",
+    "shòushāng"
+   ]
+  ]
+ },
+ {
+  "id": "h6-bude",
+  "lv": 6,
+  "k": [
+   "不得不"
+  ],
+  "t": "Having to: 不得不",
+  "p": "不得不 + verb",
+  "n": "不得不 means \"have no choice but to\". Something outside the speaker forces the action. It is stronger than 只好.",
+  "x": [
+   {
+    "h": "下雨了，我们不得不回家。",
+    "py": "Xiàyǔ le, wǒmen bùdébù huíjiā.",
+    "en": "It rained, so we had to go home.",
+    "ch": [
+     "下雨",
+     "了，",
+     "我们",
+     "不得不",
+     "回家。"
+    ],
+    "chp": [
+     "xiàyǔ",
+     "le",
+     "wǒmen",
+     "bùdébù",
+     "huíjiā"
+    ],
+    "g": "不得不",
+    "gp": "bùdébù"
+   },
+   {
+    "h": "他病了，不得不请假。",
+    "py": "Tā bìng le, bùdébù qǐngjià.",
+    "en": "He fell ill and had to take leave.",
+    "ch": [
+     "他",
+     "病",
+     "了，",
+     "不得不",
+     "请假。"
+    ],
+    "chp": [
+     "tā",
+     "bìng",
+     "le",
+     "bùdébù",
+     "qǐngjià"
+    ],
+    "g": "不得不",
+    "gp": "bùdébù"
+   },
+   {
+    "h": "为了工作，我不得不搬到上海。",
+    "py": "Wèile gōngzuò, wǒ bùdébù bāndào shànghǎi.",
+    "en": "For work, I have to move to Shanghai.",
+    "ch": [
+     "为了",
+     "工作，",
+     "我",
+     "不得不",
+     "搬到",
+     "上海。"
+    ],
+    "chp": [
+     "wèile",
+     "gōngzuò",
+     "wǒ",
+     "bùdébù",
+     "bāndào",
+     "shànghǎi"
+    ],
+    "g": "不得不",
+    "gp": "bùdébù"
+   }
+  ],
+  "d": [
+   [
+    "只好",
+    "zhǐhǎo"
+   ],
+   [
+    "必须",
+    "bìxū"
+   ],
+   [
+    "不用",
+    "búyòng"
+   ],
+   [
+    "应该",
+    "yīnggāi"
+   ]
+  ]
+ },
+ {
+  "id": "h6-jinguan",
+  "lv": 6,
+  "k": [
+   "尽管"
+  ],
+  "t": "Even though: 尽管...但是...",
+  "p": "尽管 A，但是 / 可是 / 还是 B",
+  "n": "尽管 means \"although, even though\" and is close to 虽然. It states a fact, and 但是, 可是, 还是 or 却 brings the contrast.",
+  "x": [
+   {
+    "h": "尽管很累，他还是完成了工作。",
+    "py": "Jǐnguǎn hěn lèi, tā háishi wánchéng le gōngzuò.",
+    "en": "Although tired, he still finished the work.",
+    "ch": [
+     "尽管",
+     "很",
+     "累，",
+     "他",
+     "还是",
+     "完成",
+     "了",
+     "工作。"
+    ],
+    "chp": [
+     "jǐnguǎn",
+     "hěn",
+     "lèi",
+     "tā",
+     "háishi",
+     "wánchéng",
+     "le",
+     "gōngzuò"
+    ],
+    "g": "尽管",
+    "gp": "jǐnguǎn"
+   },
+   {
+    "h": "尽管天气不好，大家都来了。",
+    "py": "Jǐnguǎn tiānqì bù hǎo, dàjiā dōu lái le.",
+    "en": "Even though the weather was bad, everyone came.",
+    "ch": [
+     "尽管",
+     "天气",
+     "不",
+     "好，",
+     "大家",
+     "都",
+     "来",
+     "了。"
+    ],
+    "chp": [
+     "jǐnguǎn",
+     "tiānqì",
+     "bù",
+     "hǎo",
+     "dàjiā",
+     "dōu",
+     "lái",
+     "le"
+    ],
+    "g": "尽管",
+    "gp": "jǐnguǎn"
+   },
+   {
+    "h": "尽管他很年轻，但是经验很丰富。",
+    "py": "Jǐnguǎn tā hěn niánqīng, dànshì jīngyàn hěn fēngfù.",
+    "en": "Although he is young, he is very experienced.",
+    "ch": [
+     "尽管",
+     "他",
+     "很",
+     "年轻，",
+     "但是",
+     "经验",
+     "很",
+     "丰富。"
+    ],
+    "chp": [
+     "jǐnguǎn",
+     "tā",
+     "hěn",
+     "niánqīng",
+     "dànshì",
+     "jīngyàn",
+     "hěn",
+     "fēngfù"
+    ],
+    "g": "尽管",
+    "gp": "jǐnguǎn"
+   }
+  ],
+  "d": [
+   [
+    "虽然",
+    "suīrán"
+   ],
+   [
+    "即使",
+    "jíshǐ"
+   ],
+   [
+    "因为",
+    "yīnwèi"
+   ],
+   [
+    "不管",
+    "bùguǎn"
+   ]
+  ]
+ },
+ {
+  "id": "h6-kongpa",
+  "lv": 6,
+  "k": [
+   "恐怕"
+  ],
+  "t": "I'm afraid that: 恐怕",
+  "p": "恐怕 + (unwelcome) guess",
+  "n": "恐怕 means \"I am afraid that\" or \"probably\". It politely guesses something unwelcome and goes before the verb or the clause.",
+  "x": [
+   {
+    "h": "他恐怕不会来了。",
+    "py": "Tā kǒngpà bú huì lái le.",
+    "en": "I am afraid he will not come.",
+    "ch": [
+     "他",
+     "恐怕",
+     "不",
+     "会",
+     "来",
+     "了。"
+    ],
+    "chp": [
+     "tā",
+     "kǒngpà",
+     "bú",
+     "huì",
+     "lái",
+     "le"
+    ],
+    "g": "恐怕",
+    "gp": "kǒngpà"
+   },
+   {
+    "h": "恐怕要下雨了。",
+    "py": "Kǒngpà yào xiàyǔ le.",
+    "en": "I am afraid it is going to rain.",
+    "ch": [
+     "恐怕",
+     "要",
+     "下雨",
+     "了。"
+    ],
+    "chp": [
+     "kǒngpà",
+     "yào",
+     "xiàyǔ",
+     "le"
+    ],
+    "g": "恐怕",
+    "gp": "kǒngpà"
+   },
+   {
+    "h": "这件事恐怕没那么简单。",
+    "py": "Zhè jiàn shì kǒngpà méi nàme jiǎndān.",
+    "en": "I am afraid this is not so simple.",
+    "ch": [
+     "这件",
+     "事",
+     "恐怕",
+     "没",
+     "那么",
+     "简单。"
+    ],
+    "chp": [
+     "zhè jiàn",
+     "shì",
+     "kǒngpà",
+     "méi",
+     "nàme",
+     "jiǎndān"
+    ],
+    "g": "恐怕",
+    "gp": "kǒngpà"
+   }
+  ],
+  "d": [
+   [
+    "也许",
+    "yěxǔ"
+   ],
+   [
+    "可能",
+    "kěnéng"
+   ],
+   [
+    "大概",
+    "dàgài"
+   ],
+   [
+    "一定",
+    "yídìng"
+   ]
+  ]
+ },
+ {
+  "id": "h6-jiezhe",
+  "lv": 6,
+  "k": [
+   "接着",
+   "于是"
+  ],
+  "t": "One thing after another: 接着 / 于是",
+  "p": "A，接着 / 于是 B",
+  "n": "接着 means \"next, then\" and puts events in order. 于是 also means \"so, then\", but the second event happens because of the first.",
+  "x": [
+   {
+    "h": "他先唱了一首歌，接着跳了一个舞。",
+    "py": "Tā xiān chàng le yì shǒu gē, jiēzhe tiào le yí ge wǔ.",
+    "en": "He sang a song first, then danced.",
+    "ch": [
+     "他",
+     "先",
+     "唱",
+     "了",
+     "一首",
+     "歌，",
+     "接着",
+     "跳",
+     "了",
+     "一个",
+     "舞。"
+    ],
+    "chp": [
+     "tā",
+     "xiān",
+     "chàng",
+     "le",
+     "yì shǒu",
+     "gē",
+     "jiēzhe",
+     "tiào",
+     "le",
+     "yí ge",
+     "wǔ"
+    ],
+    "g": "接着",
+    "gp": "jiēzhe"
+   },
+   {
+    "h": "我没有钥匙，于是给朋友打了电话。",
+    "py": "Wǒ méiyǒu yàoshi, yúshì gěi péngyou dǎ le diànhuà.",
+    "en": "I had no key, so I phoned a friend.",
+    "ch": [
+     "我",
+     "没有",
+     "钥匙，",
+     "于是",
+     "给",
+     "朋友",
+     "打",
+     "了",
+     "电话。"
+    ],
+    "chp": [
+     "wǒ",
+     "méiyǒu",
+     "yàoshi",
+     "yúshì",
+     "gěi",
+     "péngyou",
+     "dǎ",
+     "le",
+     "diànhuà"
+    ],
+    "g": "于是",
+    "gp": "yúshì"
+   },
+   {
+    "h": "天黑了，于是我们回家了。",
+    "py": "Tiān hēi le, yúshì wǒmen huíjiā le.",
+    "en": "It got dark, so we went home.",
+    "ch": [
+     "天",
+     "黑",
+     "了，",
+     "于是",
+     "我们",
+     "回家",
+     "了。"
+    ],
+    "chp": [
+     "tiān",
+     "hēi",
+     "le",
+     "yúshì",
+     "wǒmen",
+     "huíjiā",
+     "le"
+    ],
+    "g": "于是",
+    "gp": "yúshì"
+   }
+  ],
+  "d": [
+   [
+    "然后",
+    "ránhòu"
+   ],
+   [
+    "后来",
+    "hòulái"
+   ],
+   [
+    "因此",
+    "yīncǐ"
+   ],
+   [
+    "所以",
+    "suǒyǐ"
+   ]
+  ]
+ },
+ {
+  "id": "h6-jingran",
+  "lv": 6,
+  "k": [
+   "竟然"
+  ],
+  "t": "Unexpectedly: 竟然",
+  "p": "竟然 + verb",
+  "n": "竟然 means \"unexpectedly, to one's surprise\". It goes before the verb to show that something was not what the speaker expected.",
+  "x": [
+   {
+    "h": "他竟然忘了我的生日。",
+    "py": "Tā jìngrán wàng le wǒ de shēngrì.",
+    "en": "He actually forgot my birthday.",
+    "ch": [
+     "他",
+     "竟然",
+     "忘",
+     "了",
+     "我",
+     "的",
+     "生日。"
+    ],
+    "chp": [
+     "tā",
+     "jìngrán",
+     "wàng",
+     "le",
+     "wǒ",
+     "de",
+     "shēngrì"
+    ],
+    "g": "竟然",
+    "gp": "jìngrán"
+   },
+   {
+    "h": "这么难的题，他竟然做对了。",
+    "py": "Zhème nán de tí, tā jìngrán zuòduì le.",
+    "en": "Such a hard question, and he got it right.",
+    "ch": [
+     "这么",
+     "难",
+     "的",
+     "题，",
+     "他",
+     "竟然",
+     "做对",
+     "了。"
+    ],
+    "chp": [
+     "zhème",
+     "nán",
+     "de",
+     "tí",
+     "tā",
+     "jìngrán",
+     "zuòduì",
+     "le"
+    ],
+    "g": "竟然",
+    "gp": "jìngrán"
+   },
+   {
+    "h": "我竟然在这里遇到了老同学。",
+    "py": "Wǒ jìngrán zài zhèlǐ yùdào le lǎo tóngxué.",
+    "en": "I never expected to meet an old classmate here.",
+    "ch": [
+     "我",
+     "竟然",
+     "在",
+     "这里",
+     "遇到",
+     "了",
+     "老",
+     "同学。"
+    ],
+    "chp": [
+     "wǒ",
+     "jìngrán",
+     "zài",
+     "zhèlǐ",
+     "yùdào",
+     "le",
+     "lǎo",
+     "tóngxué"
+    ],
+    "g": "竟然",
+    "gp": "jìngrán"
+   }
+  ],
+  "d": [
+   [
+    "果然",
+    "guǒrán"
+   ],
+   [
+    "突然",
+    "tūrán"
+   ],
+   [
+    "终于",
+    "zhōngyú"
+   ],
+   [
+    "其实",
+    "qíshí"
+   ]
+  ]
+ },
+ {
+  "id": "h6-huxiang",
+  "lv": 6,
+  "k": [
+   "互相"
+  ],
+  "t": "Each other: 互相",
+  "p": "互相 + verb",
+  "n": "互相 means \"each other, mutually\". It goes before a verb whose action goes both ways, and the subject is plural or two people.",
+  "x": [
+   {
+    "h": "朋友之间要互相帮助。",
+    "py": "Péngyou zhījiān yào hùxiāng bāngzhù.",
+    "en": "Friends should help each other.",
+    "ch": [
+     "朋友",
+     "之间",
+     "要",
+     "互相",
+     "帮助。"
+    ],
+    "chp": [
+     "péngyou",
+     "zhījiān",
+     "yào",
+     "hùxiāng",
+     "bāngzhù"
+    ],
+    "g": "互相",
+    "gp": "hùxiāng"
+   },
+   {
+    "h": "我们互相学习。",
+    "py": "Wǒmen hùxiāng xuéxí.",
+    "en": "We learn from each other.",
+    "ch": [
+     "我们",
+     "互相",
+     "学习。"
+    ],
+    "chp": [
+     "wǒmen",
+     "hùxiāng",
+     "xuéxí"
+    ],
+    "g": "互相",
+    "gp": "hùxiāng"
+   },
+   {
+    "h": "他们互相不认识。",
+    "py": "Tāmen hùxiāng bú rènshi.",
+    "en": "They do not know each other.",
+    "ch": [
+     "他们",
+     "互相",
+     "不",
+     "认识。"
+    ],
+    "chp": [
+     "tāmen",
+     "hùxiāng",
+     "bú",
+     "rènshi"
+    ],
+    "g": "互相",
+    "gp": "hùxiāng"
+   }
+  ],
+  "d": [
+   [
+    "一起",
+    "yìqǐ"
+   ],
+   [
+    "自己",
+    "zìjǐ"
+   ],
+   [
+    "别人",
+    "biéren"
+   ],
+   [
+    "同时",
+    "tóngshí"
+   ]
+  ]
+ },
+ {
+  "id": "h6-qianwan",
+  "lv": 6,
+  "k": [
+   "千万"
+  ],
+  "t": "Be sure to: 千万",
+  "p": "千万 + 别 / 要 + verb",
+  "n": "千万 stresses a warning or request: \"be sure to\" or, with 别 or 不要, \"whatever you do, do not\". It is only used when advising or telling someone.",
+  "x": [
+   {
+    "h": "你千万别忘了带护照。",
+    "py": "Nǐ qiānwàn bié wàng le dài hùzhào.",
+    "en": "Whatever you do, do not forget your passport.",
+    "ch": [
+     "你",
+     "千万",
+     "别",
+     "忘",
+     "了",
+     "带",
+     "护照。"
+    ],
+    "chp": [
+     "nǐ",
+     "qiānwàn",
+     "bié",
+     "wàng",
+     "le",
+     "dài",
+     "hùzhào"
+    ],
+    "g": "千万",
+    "gp": "qiānwàn"
+   },
+   {
+    "h": "路上千万要小心。",
+    "py": "Lùshàng qiānwàn yào xiǎoxīn.",
+    "en": "Be very careful on the way.",
+    "ch": [
+     "路上",
+     "千万",
+     "要",
+     "小心。"
+    ],
+    "chp": [
+     "lùshàng",
+     "qiānwàn",
+     "yào",
+     "xiǎoxīn"
+    ],
+    "g": "千万",
+    "gp": "qiānwàn"
+   },
+   {
+    "h": "这件事千万不要告诉别人。",
+    "py": "Zhè jiàn shì qiānwàn búyào gàosu biéren.",
+    "en": "Do not tell anyone about this, whatever you do.",
+    "ch": [
+     "这件",
+     "事",
+     "千万",
+     "不要",
+     "告诉",
+     "别人。"
+    ],
+    "chp": [
+     "zhè jiàn",
+     "shì",
+     "qiānwàn",
+     "búyào",
+     "gàosu",
+     "biéren"
+    ],
+    "g": "千万",
+    "gp": "qiānwàn"
+   }
+  ],
+  "d": [
+   [
+    "一定",
+    "yídìng"
+   ],
+   [
+    "必须",
+    "bìxū"
+   ],
+   [
+    "应该",
+    "yīnggāi"
+   ],
+   [
+    "别",
+    "bié"
+   ]
+  ]
+ },
+ {
+  "id": "h6-youyu",
+  "lv": 6,
+  "k": [
+   "由于",
+   "因此"
+  ],
+  "t": "Because / therefore: 由于...因此...",
+  "p": "由于 A，因此 B",
+  "n": "由于 means \"because of\" and starts the cause. 因此 means \"for this reason\" and starts the result. They are more formal than 因为...所以... and can be used on their own.",
+  "x": [
+   {
+    "h": "由于天气不好，航班推迟了。",
+    "py": "Yóuyú tiānqì bù hǎo, hángbān tuīchí le.",
+    "en": "Because of the bad weather, the flight was delayed.",
+    "ch": [
+     "由于",
+     "天气",
+     "不",
+     "好，",
+     "航班",
+     "推迟",
+     "了。"
+    ],
+    "chp": [
+     "yóuyú",
+     "tiānqì",
+     "bù",
+     "hǎo",
+     "hángbān",
+     "tuīchí",
+     "le"
+    ],
+    "g": "由于",
+    "gp": "yóuyú"
+   },
+   {
+    "h": "他很努力，因此成绩很好。",
+    "py": "Tā hěn nǔlì, yīncǐ chéngjì hěn hǎo.",
+    "en": "He works hard, so his results are good.",
+    "ch": [
+     "他",
+     "很",
+     "努力，",
+     "因此",
+     "成绩",
+     "很",
+     "好。"
+    ],
+    "chp": [
+     "tā",
+     "hěn",
+     "nǔlì",
+     "yīncǐ",
+     "chéngjì",
+     "hěn",
+     "hǎo"
+    ],
+    "g": "因此",
+    "gp": "yīncǐ"
+   },
+   {
+    "h": "由于堵车，我迟到了。",
+    "py": "Yóuyú dǔchē, wǒ chídào le.",
+    "en": "Because of the traffic, I was late.",
+    "ch": [
+     "由于",
+     "堵车，",
+     "我",
+     "迟到",
+     "了。"
+    ],
+    "chp": [
+     "yóuyú",
+     "dǔchē",
+     "wǒ",
+     "chídào",
+     "le"
+    ],
+    "g": "由于",
+    "gp": "yóuyú"
+   }
+  ],
+  "d": [
+   [
+    "因为",
+    "yīnwèi"
+   ],
+   [
+    "所以",
+    "suǒyǐ"
+   ],
+   [
+    "为了",
+    "wèile"
+   ],
+   [
+    "于是",
+    "yúshì"
+   ]
+  ]
+ },
+ {
+  "id": "h6-bei",
+  "lv": 6,
+  "k": [
+   "倍"
+  ],
+  "t": "Times as much: 倍",
+  "p": "A 是 B 的 + number + 倍",
+  "n": "倍 means \"times\" or \"-fold\". A 是 B 的 三倍 means A is three times B. 比...高 + number + 倍 says how much more.",
+  "x": [
+   {
+    "h": "这个房间是那个的两倍大。",
+    "py": "Zhège fángjiān shì nàge de liǎng bèi dà.",
+    "en": "This room is twice as big as that one.",
+    "ch": [
+     "这个",
+     "房间",
+     "是",
+     "那个",
+     "的",
+     "两倍",
+     "大。"
+    ],
+    "chp": [
+     "zhège",
+     "fángjiān",
+     "shì",
+     "nàge",
+     "de",
+     "liǎng bèi",
+     "dà"
+    ],
+    "g": "倍",
+    "gp": "bèi"
+   },
+   {
+    "h": "他的工资是我的三倍。",
+    "py": "Tā de gōngzī shì wǒ de sān bèi.",
+    "en": "His pay is three times mine.",
+    "ch": [
+     "他",
+     "的",
+     "工资",
+     "是",
+     "我",
+     "的",
+     "三倍。"
+    ],
+    "chp": [
+     "tā",
+     "de",
+     "gōngzī",
+     "shì",
+     "wǒ",
+     "de",
+     "sān bèi"
+    ],
+    "g": "倍",
+    "gp": "bèi"
+   },
+   {
+    "h": "今年的价格比去年高了一倍。",
+    "py": "Jīnnián de jiàgé bǐ qùnián gāo le yí bèi.",
+    "en": "This year the price is double last year.",
+    "ch": [
+     "今年",
+     "的",
+     "价格",
+     "比",
+     "去年",
+     "高",
+     "了",
+     "一倍。"
+    ],
+    "chp": [
+     "jīnnián",
+     "de",
+     "jiàgé",
+     "bǐ",
+     "qùnián",
+     "gāo",
+     "le",
+     "yí bèi"
+    ],
+    "g": "倍",
+    "gp": "bèi"
+   }
+  ],
+  "d": [
+   [
+    "半",
+    "bàn"
+   ],
+   [
+    "百分之",
+    "bǎifēnzhī"
+   ],
+   [
+    "更",
+    "gèng"
+   ],
+   [
+    "一样",
+    "yíyàng"
+   ]
+  ]
+ },
+ {
+  "id": "h6-youqi",
+  "lv": 6,
+  "k": [
+   "尤其"
+  ],
+  "t": "Especially: 尤其",
+  "p": "A，尤其是 B",
+  "n": "尤其 means \"especially, in particular\". It picks out one thing from a group, often as 尤其是 + noun, or goes before an adjective or verb.",
+  "x": [
+   {
+    "h": "我喜欢水果，尤其是苹果。",
+    "py": "Wǒ xǐhuan shuǐguǒ, yóuqí shì píngguǒ.",
+    "en": "I like fruit, especially apples.",
+    "ch": [
+     "我",
+     "喜欢",
+     "水果，",
+     "尤其是",
+     "苹果。"
+    ],
+    "chp": [
+     "wǒ",
+     "xǐhuan",
+     "shuǐguǒ",
+     "yóuqí shì",
+     "píngguǒ"
+    ],
+    "g": "尤其",
+    "gp": "yóuqí"
+   },
+   {
+    "h": "北京的冬天很冷，尤其是晚上。",
+    "py": "Běijīng de dōngtiān hěn lěng, yóuqí shì wǎnshang.",
+    "en": "Beijing winters are cold, especially at night.",
+    "ch": [
+     "北京",
+     "的",
+     "冬天",
+     "很",
+     "冷，",
+     "尤其是",
+     "晚上。"
+    ],
+    "chp": [
+     "běijīng",
+     "de",
+     "dōngtiān",
+     "hěn",
+     "lěng",
+     "yóuqí shì",
+     "wǎnshang"
+    ],
+    "g": "尤其",
+    "gp": "yóuqí"
+   },
+   {
+    "h": "他喜欢运动，尤其喜欢游泳。",
+    "py": "Tā xǐhuan yùndòng, yóuqí xǐhuan yóuyǒng.",
+    "en": "He likes sport, and especially likes swimming.",
+    "ch": [
+     "他",
+     "喜欢",
+     "运动，",
+     "尤其",
+     "喜欢",
+     "游泳。"
+    ],
+    "chp": [
+     "tā",
+     "xǐhuan",
+     "yùndòng",
+     "yóuqí",
+     "xǐhuan",
+     "yóuyǒng"
+    ],
+    "g": "尤其",
+    "gp": "yóuqí"
+   }
+  ],
+  "d": [
+   [
+    "特别",
+    "tèbié"
+   ],
+   [
+    "更",
+    "gèng"
+   ],
+   [
+    "最",
+    "zuì"
+   ],
+   [
+    "其实",
+    "qíshí"
+   ]
+  ]
+ },
+ {
+  "id": "h6-bujin",
+  "lv": 6,
+  "k": [
+   "不仅"
+  ],
+  "t": "Not only: 不仅...而且...",
+  "p": "不仅 A，而且 / 还 / 也 B",
+  "n": "不仅 A，而且 B means \"not only A but also B\". It works like 不但...而且... but is a bit more formal. B is usually the stronger point, and 还, 也 or 都 can replace 而且.",
+  "x": [
+   {
+    "h": "他不仅会说中文，而且会说日语。",
+    "py": "Tā bùjǐn huì shuō zhōngwén, érqiě huì shuō rìyǔ.",
+    "en": "He can speak not only Chinese but also Japanese.",
+    "ch": [
+     "他",
+     "不仅",
+     "会",
+     "说",
+     "中文，",
+     "而且",
+     "会",
+     "说",
+     "日语。"
+    ],
+    "chp": [
+     "tā",
+     "bùjǐn",
+     "huì",
+     "shuō",
+     "zhōngwén",
+     "érqiě",
+     "huì",
+     "shuō",
+     "rìyǔ"
+    ],
+    "g": "不仅",
+    "gp": "bùjǐn"
+   },
+   {
+    "h": "这家店不仅便宜，而且质量很好。",
+    "py": "Zhè jiā diàn bùjǐn piányi, érqiě zhìliàng hěn hǎo.",
+    "en": "This shop is not only cheap, but the quality is good too.",
+    "ch": [
+     "这家",
+     "店",
+     "不仅",
+     "便宜，",
+     "而且",
+     "质量",
+     "很",
+     "好。"
+    ],
+    "chp": [
+     "zhè jiā",
+     "diàn",
+     "bùjǐn",
+     "piányi",
+     "érqiě",
+     "zhìliàng",
+     "hěn",
+     "hǎo"
+    ],
+    "g": "不仅",
+    "gp": "bùjǐn"
+   },
+   {
+    "h": "她不仅聪明，还很努力。",
+    "py": "Tā bùjǐn cōngmíng, hái hěn nǔlì.",
+    "en": "She is not only clever, but works hard too.",
+    "ch": [
+     "她",
+     "不仅",
+     "聪明，",
+     "还",
+     "很",
+     "努力。"
+    ],
+    "chp": [
+     "tā",
+     "bùjǐn",
+     "cōngmíng",
+     "hái",
+     "hěn",
+     "nǔlì"
+    ],
+    "g": "不仅",
+    "gp": "bùjǐn"
+   }
+  ],
+  "d": [
+   [
+    "不但",
+    "búdàn"
+   ],
+   [
+    "而且",
+    "érqiě"
+   ],
+   [
+    "除了",
+    "chúle"
+   ],
+   [
+    "虽然",
+    "suīrán"
+   ]
+  ]
+ },
+ {
+  "id": "h6-shaowei",
+  "lv": 6,
+  "k": [
+   "稍微"
+  ],
+  "t": "A little: 稍微",
+  "p": "稍微 + verb / adjective + 一点 / 一下",
+  "n": "稍微 means \"slightly, a little\". It is usually followed by 一点, 一下 or 有点, and the change or amount is small.",
+  "x": [
+   {
+    "h": "请稍微等一下。",
+    "py": "Qǐng shāowēi děng yíxià.",
+    "en": "Please wait a moment.",
+    "ch": [
+     "请",
+     "稍微",
+     "等",
+     "一下。"
+    ],
+    "chp": [
+     "qǐng",
+     "shāowēi",
+     "děng",
+     "yíxià"
+    ],
+    "g": "稍微",
+    "gp": "shāowēi"
+   },
+   {
+    "h": "今天稍微有点冷。",
+    "py": "Jīntiān shāowēi yǒudiǎn lěng.",
+    "en": "It is a little cold today.",
+    "ch": [
+     "今天",
+     "稍微",
+     "有点",
+     "冷。"
+    ],
+    "chp": [
+     "jīntiān",
+     "shāowēi",
+     "yǒudiǎn",
+     "lěng"
+    ],
+    "g": "稍微",
+    "gp": "shāowēi"
+   },
+   {
+    "h": "你可以稍微便宜一点吗？",
+    "py": "Nǐ kěyǐ shāowēi piányi yìdiǎn ma?",
+    "en": "Could you make it a little cheaper?",
+    "ch": [
+     "你",
+     "可以",
+     "稍微",
+     "便宜",
+     "一点",
+     "吗？"
+    ],
+    "chp": [
+     "nǐ",
+     "kěyǐ",
+     "shāowēi",
+     "piányi",
+     "yìdiǎn",
+     "ma"
+    ],
+    "g": "稍微",
+    "gp": "shāowēi"
+   }
+  ],
+  "d": [
+   [
+    "比较",
+    "bǐjiào"
+   ],
+   [
+    "一点儿",
+    "yìdiǎnr"
+   ],
+   [
+    "有点儿",
+    "yǒudiǎnr"
+   ],
+   [
+    "非常",
+    "fēicháng"
+   ]
+  ]
+ },
+ {
+  "id": "h6-ranr",
+  "lv": 6,
+  "k": [
+   "然而"
+  ],
+  "t": "However: 然而",
+  "p": "A，然而 B",
+  "n": "然而 means \"however, but\". It begins a second clause or sentence that goes against the first. It is formal and mostly written; 但是 and 可是 are the spoken forms.",
+  "x": [
+   {
+    "h": "他很努力，然而没有成功。",
+    "py": "Tā hěn nǔlì, rán'ér méiyǒu chénggōng.",
+    "en": "He worked hard, but did not succeed.",
+    "ch": [
+     "他",
+     "很",
+     "努力，",
+     "然而",
+     "没有",
+     "成功。"
+    ],
+    "chp": [
+     "tā",
+     "hěn",
+     "nǔlì",
+     "rán'ér",
+     "méiyǒu",
+     "chénggōng"
+    ],
+    "g": "然而",
+    "gp": "rán'ér"
+   },
+   {
+    "h": "我想去，然而没有时间。",
+    "py": "Wǒ xiǎng qù, rán'ér méiyǒu shíjiān.",
+    "en": "I want to go, but I have no time.",
+    "ch": [
+     "我",
+     "想",
+     "去，",
+     "然而",
+     "没有",
+     "时间。"
+    ],
+    "chp": [
+     "wǒ",
+     "xiǎng",
+     "qù",
+     "rán'ér",
+     "méiyǒu",
+     "shíjiān"
+    ],
+    "g": "然而",
+    "gp": "rán'ér"
+   },
+   {
+    "h": "这个办法听起来不错，然而很难做到。",
+    "py": "Zhège bànfǎ tīng qǐlái búcuò, rán'ér hěn nán zuòdào.",
+    "en": "This sounds like a good idea, but it is hard to do.",
+    "ch": [
+     "这个",
+     "办法",
+     "听",
+     "起来",
+     "不错，",
+     "然而",
+     "很",
+     "难",
+     "做到。"
+    ],
+    "chp": [
+     "zhège",
+     "bànfǎ",
+     "tīng",
+     "qǐlái",
+     "búcuò",
+     "rán'ér",
+     "hěn",
+     "nán",
+     "zuòdào"
+    ],
+    "g": "然而",
+    "gp": "rán'ér"
+   }
+  ],
+  "d": [
+   [
+    "但是",
+    "dànshì"
+   ],
+   [
+    "可是",
+    "kěshì"
+   ],
+   [
+    "不过",
+    "bùguò"
+   ],
+   [
+    "而",
+    "ér"
+   ]
+  ]
+ },
+ {
+  "id": "h6-buliao",
+  "lv": 6,
+  "k": [
+   "受不了"
+  ],
+  "t": "Can't manage it: 不了 and 得了",
+  "p": "verb + 不了 / 得了",
+  "n": "Verb + 不了 means \"cannot\" (cannot manage it, or it cannot happen) and verb + 得了 means \"can\". 受不了 means \"cannot stand\". Here 了 is read liǎo, not le.",
+  "x": [
+   {
+    "h": "这么热的天，我真受不了。",
+    "py": "Zhème rè de tiān, wǒ zhēn shòubuliǎo.",
+    "en": "I cannot stand such hot weather.",
+    "ch": [
+     "这么",
+     "热",
+     "的",
+     "天，",
+     "我",
+     "真",
+     "受不了。"
+    ],
+    "chp": [
+     "zhème",
+     "rè",
+     "de",
+     "tiān",
+     "wǒ",
+     "zhēn",
+     "shòubuliǎo"
+    ],
+    "g": "受不了",
+    "gp": "shòubuliǎo"
+   },
+   {
+    "h": "这么多菜，我们吃不了。",
+    "py": "Zhème duō cài, wǒmen chī bùliǎo.",
+    "en": "We cannot finish so much food.",
+    "ch": [
+     "这么",
+     "多",
+     "菜，",
+     "我们",
+     "吃",
+     "不了。"
+    ],
+    "chp": [
+     "zhème",
+     "duō",
+     "cài",
+     "wǒmen",
+     "chī",
+     "bùliǎo"
+    ],
+    "g": "不了",
+    "gp": "bùliǎo"
+   },
+   {
+    "h": "明天的会，你去得了吗？",
+    "py": "Míngtiān de huì, nǐ qù déliǎo ma?",
+    "en": "Can you make it to tomorrow's meeting?",
+    "ch": [
+     "明天",
+     "的",
+     "会，",
+     "你",
+     "去",
+     "得了",
+     "吗？"
+    ],
+    "chp": [
+     "míngtiān",
+     "de",
+     "huì",
+     "nǐ",
+     "qù",
+     "déliǎo",
+     "ma"
+    ],
+    "g": "得了",
+    "gp": "déliǎo"
+   }
+  ],
+  "d": [
+   [
+    "不用",
+    "búyòng"
+   ],
+   [
+    "没有",
+    "méiyǒu"
+   ],
+   [
+    "不会",
+    "búhuì"
+   ],
+   [
+    "不能",
+    "bùnéng"
+   ]
+  ]
+ },
+ {
+  "id": "h6-xiangfan",
+  "lv": 6,
+  "k": [
+   "相反"
+  ],
+  "t": "On the contrary: 相反",
+  "p": "A。相反，B  /  A 和 B 相反",
+  "n": "相反 means \"opposite, on the contrary\". At the start of a clause it says the truth is the opposite of what was just said, and in A 和 B 相反 it says two things are opposites.",
+  "x": [
+   {
+    "h": "他没有生气，相反，他很高兴。",
+    "py": "Tā méiyǒu shēngqì, xiāngfǎn, tā hěn gāoxìng.",
+    "en": "He was not angry. On the contrary, he was happy.",
+    "ch": [
+     "他",
+     "没有",
+     "生气，",
+     "相反，",
+     "他",
+     "很",
+     "高兴。"
+    ],
+    "chp": [
+     "tā",
+     "méiyǒu",
+     "shēngqì",
+     "xiāngfǎn",
+     "tā",
+     "hěn",
+     "gāoxìng"
+    ],
+    "g": "相反",
+    "gp": "xiāngfǎn"
+   },
+   {
+    "h": "我的看法和他的相反。",
+    "py": "Wǒ de kànfǎ hé tā de xiāngfǎn.",
+    "en": "My view is the opposite of his.",
+    "ch": [
+     "我",
+     "的",
+     "看法",
+     "和",
+     "他",
+     "的",
+     "相反。"
+    ],
+    "chp": [
+     "wǒ",
+     "de",
+     "kànfǎ",
+     "hé",
+     "tā",
+     "de",
+     "xiāngfǎn"
+    ],
+    "g": "相反",
+    "gp": "xiāngfǎn"
+   },
+   {
+    "h": "这不是坏事，相反是好事。",
+    "py": "Zhè búshì huàishì, xiāngfǎn shì hǎoshì.",
+    "en": "This is not a bad thing; on the contrary, it is a good thing.",
+    "ch": [
+     "这",
+     "不是",
+     "坏事，",
+     "相反",
+     "是",
+     "好事。"
+    ],
+    "chp": [
+     "zhè",
+     "búshì",
+     "huàishì",
+     "xiāngfǎn",
+     "shì",
+     "hǎoshì"
+    ],
+    "g": "相反",
+    "gp": "xiāngfǎn"
+   }
+  ],
+  "d": [
+   [
+    "反对",
+    "fǎnduì"
+   ],
+   [
+    "但是",
+    "dànshì"
+   ],
+   [
+    "一样",
+    "yíyàng"
+   ],
+   [
+    "相同",
+    "xiāngtóng"
+   ]
+  ]
+ },
+ {
+  "id": "h6-wangwang",
+  "lv": 6,
+  "k": [
+   "往往"
+  ],
+  "t": "Often, as a rule: 往往",
+  "p": "往往 + verb",
+  "n": "往往 means \"often, more often than not\". It describes a pattern you have seen happen again and again, not a plan, so it is not used for the future or for a single event.",
+  "x": [
+   {
+    "h": "周末他往往在家看书。",
+    "py": "Zhōumò tā wǎngwǎng zàijiā kànshū.",
+    "en": "At weekends he usually reads at home.",
+    "ch": [
+     "周末",
+     "他",
+     "往往",
+     "在家",
+     "看书。"
+    ],
+    "chp": [
+     "zhōumò",
+     "tā",
+     "wǎngwǎng",
+     "zàijiā",
+     "kànshū"
+    ],
+    "g": "往往",
+    "gp": "wǎngwǎng"
+   },
+   {
+    "h": "下雨的时候，路上往往很堵。",
+    "py": "Xiàyǔ de shíhou, lùshàng wǎngwǎng hěn dǔ.",
+    "en": "When it rains, the roads are often jammed.",
+    "ch": [
+     "下雨",
+     "的",
+     "时候，",
+     "路上",
+     "往往",
+     "很",
+     "堵。"
+    ],
+    "chp": [
+     "xiàyǔ",
+     "de",
+     "shíhou",
+     "lùshàng",
+     "wǎngwǎng",
+     "hěn",
+     "dǔ"
+    ],
+    "g": "往往",
+    "gp": "wǎngwǎng"
+   },
+   {
+    "h": "工作忙的人往往睡得很晚。",
+    "py": "Gōngzuò máng de rén wǎngwǎng shuì de hěn wǎn.",
+    "en": "Busy people often go to bed very late.",
+    "ch": [
+     "工作",
+     "忙",
+     "的",
+     "人",
+     "往往",
+     "睡",
+     "得",
+     "很",
+     "晚。"
+    ],
+    "chp": [
+     "gōngzuò",
+     "máng",
+     "de",
+     "rén",
+     "wǎngwǎng",
+     "shuì",
+     "de",
+     "hěn",
+     "wǎn"
+    ],
+    "g": "往往",
+    "gp": "wǎngwǎng"
+   }
+  ],
+  "d": [
+   [
+    "经常",
+    "jīngcháng"
+   ],
+   [
+    "总是",
+    "zǒngshì"
+   ],
+   [
+    "常常",
+    "chángcháng"
+   ],
+   [
+    "一直",
+    "yìzhí"
+   ]
+  ]
  }
 ]
